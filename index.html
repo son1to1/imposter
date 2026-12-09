@@ -1353,7 +1353,7 @@ ${avoidList ? `Vermeide diese Wörter: ${avoidList}` : ''}`;
         return;
       }
 
-      const candidates = players.filter(p => p.id !== staGte.playerId);
+      const candidates = players.filter(p => p.id !== state.playerId);
       root.innerHTML = `
         <div class="w-full max-w-md mx-auto game-card-lg rounded-3xl p-6 animate-pop">
           <h2 class="font-display text-2xl font-extrabold text-ink text-center mb-1">Wer ist der Impostor?</h2>
