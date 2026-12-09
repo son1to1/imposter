@@ -186,7 +186,14 @@
     const appId = typeof __app_id !== 'undefined' ? __app_id : 'impostor-party-app';
     const firebaseConfig = typeof __firebase_config !== 'undefined'
       ? JSON.parse(__firebase_config)
-      : { apiKey: "demo", authDomain: "demo.firebaseapp.com", projectId: "demo" };
+      : {
+  apiKey: "AIzaSyD67PNvjm6dj-CbJpp_OAhaMEllz0HG9Cg",
+  authDomain: "imposter-721d5.firebaseapp.com",
+  projectId: "imposter-721d5",
+  storageBucket: "imposter-721d5.firebasestorage.app",
+  messagingSenderId: "1065881775547",
+  appId: "1:1065881775547:web:dbe66525951264c6cc289e",
+  measurementId: "G-1B9C3289DS"};
 
     const app = initializeApp(firebaseConfig);
     const auth = getAuth(app);
@@ -1346,7 +1353,7 @@ ${avoidList ? `Vermeide diese Wörter: ${avoidList}` : ''}`;
         return;
       }
 
-      const candidates = players.filter(p => p.id !== state.playerId);
+      const candidates = players.filter(p => p.id !== staGte.playerId);
       root.innerHTML = `
         <div class="w-full max-w-md mx-auto game-card-lg rounded-3xl p-6 animate-pop">
           <h2 class="font-display text-2xl font-extrabold text-ink text-center mb-1">Wer ist der Impostor?</h2>
