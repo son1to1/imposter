@@ -934,7 +934,7 @@ ${avoidList ? `Vermeide diese Wörter: ${avoidList}` : ''}`;
           <!-- Left: QR & Settings -->
           <div class="lg:col-span-5 game-card-lg rounded-3xl p-6 flex flex-col items-center text-center">
             <span class="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3">QR-Code scannen</span>
-            <div onclick="openQrModal()" title="Vollbild für Tafel" class="bg-white p-3.5 rounded-2xl border-2 border-borderink cursor-pointer hover:scale-105 transition mb-3">
+            <div onclick="openQrModal()" title="Vollbild für Tafel" class="bg-white p-3.5 rounded-2xl border-2 border-borderink cursor-pointer hover:scale-105 transition mb-3"> 
               <div id="qr-container"></div>
             </div>
             <div class="font-mono text-5xl font-bold tracking-widest text-cobalt mb-1">${room.roomCode}</div>
@@ -1028,6 +1028,23 @@ ${avoidList ? `Vermeide diese Wörter: ${avoidList}` : ''}`;
           </div>
         </div>
       `;
+<div>
+  <label class="block text-xs font-extrabold uppercase tracking-wider text-zinc-500 mb-1.5">Kategorie (Circa)</label>
+  <select onchange="updateRoomSetting('category', this.value)"
+    class="w-full px-3.5 py-2.5 rounded-xl bg-paper border-2 border-borderink font-bold text-ink text-sm focus:outline-none">
+    <option value="alle" ${(room.settings.category || 'alle') === 'alle' ? 'selected' : ''}>🎲 Alle Kategorien (1.000 Fragen)</option>
+    <option value="geografie" ${room.settings.category === 'geografie' ? 'selected' : ''}>🌍 Geografie & Erde (100)</option>
+    <option value="wissenschaft" ${room.settings.category === 'wissenschaft' ? 'selected' : ''}>🔬 Wissenschaft & Natur (100)</option>
+    <option value="geschichte" ${room.settings.category === 'geschichte' ? 'selected' : ''}>🏛️ Geschichte & Politik (100)</option>
+    <option value="sport" ${room.settings.category === 'sport' ? 'selected' : ''}>⚽ Sport & Rekorde (100)</option>
+    <option value="kultur" ${room.settings.category === 'kultur' ? 'selected' : ''}>🎬 Kultur, Film & Musik (100)</option>
+    <option value="technik" ${room.settings.category === 'technik' ? 'selected' : ''}>💻 Technik, Gaming & Internet (100)</option>
+    <option value="mensch" ${room.settings.category === 'mensch' ? 'selected' : ''}>🧠 Mensch & Körper (100)</option>
+    <option value="essen" ${room.settings.category === 'essen' ? 'selected' : ''}>🍕 Essen, Trinken & Konsum (100)</option>
+    <option value="verkehr" ${room.settings.category === 'verkehr' ? 'selected' : ''}>✈️ Verkehr & Bauwerke (100)</option>
+    <option value="wirtschaft" ${room.settings.category === 'wirtschaft' ? 'selected' : ''}>💶 Wirtschaft & Gesellschaft (100)</option>
+  </select>
+</div>
 
       const qrEl = document.getElementById('qr-container');
       if (qrEl) {
