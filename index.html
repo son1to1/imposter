@@ -32,6 +32,9 @@
             cobalt: '#2563EB',
             fresh: '#16A34A',
           }
+}
+}
+};
 let wheelValue = 0;
 let wheelStep = 1;
 let wheelOffsetPx = 0;
@@ -117,9 +120,6 @@ function initCircaWheel() {
     updateWheelUI(wheelValue + dir * wheelStep);
   }, { passive: false });
 }
-        }
-      }
-    }
   </script>
 
   <style>
@@ -1154,7 +1154,7 @@ ${avoidList ? `Vermeide diese Wörter: ${avoidList}` : ''}`;
             </div>
 <div>
   <label class="block text-xs font-extrabold uppercase tracking-wider text-zinc-500 mb-1.5">Kategorie (Circa)</label>
-  <select onchange="updateRoomSetting('category', this.value)"
+  <select onchange="updateSetting('category', this.value)"
     class="w-full px-3.5 py-2.5 rounded-xl bg-paper border-2 border-borderink font-bold text-ink text-sm focus:outline-none">
     <option value="alle" ${(room.settings.category || 'alle') === 'alle' ? 'selected' : ''}>🎲 Alle Kategorien (1.000 Fragen)</option>
     <option value="geografie" ${room.settings.category === 'geografie' ? 'selected' : ''}>🌍 Geografie & Erde (100)</option>
@@ -1381,11 +1381,10 @@ ${avoidList ? `Vermeide diese Wörter: ${avoidList}` : ''}`;
               </button>
             </form>
           </div>
-        `; `;
+        `; 
     wheelValue = 0;
     wheelOffsetPx = 0;
     initCircaWheel();
-  } else {
       } else {
         root.innerHTML = `
           <div class="w-full max-w-md mx-auto game-card-lg rounded-3xl p-6 sm:p-8 text-center animate-pop">
