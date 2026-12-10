@@ -57,7 +57,7 @@
 
     function addWheelValue(delta) {
       wheelVelocity = 0;
-      wheelOffsetPx += delta > 0 ? 28 : -28;
+      wheelOffsetPx -= delta > 0 ? 28 : -28;
       wheelFloat = Math.max(0, wheelFloat + delta);
       updateWheelUI(wheelFloat);
     }
@@ -101,7 +101,7 @@
       }
       const speedMult = Math.min(8, 1 + Math.abs(wheelVelocity) * 0.12);
       const deltaVal = wheelVelocity * getDynamicStep(wheelFloat, speedMult) * 0.35;
-      wheelOffsetPx += wheelVelocity;
+      wheelOffsetPx -= wheelVelocity;
       updateWheelUI(wheelFloat + deltaVal);
       wheelVelocity *= 0.92; // Sanftes Ausrollen
       wheelAnimId = requestAnimationFrame(runWheelInertia);
@@ -128,14 +128,14 @@
         if (!dragging) return;
         const now = performance.now();
         const dt = Math.max(8, now - lastTime);
-        const dx = clientX - lastX; // Nach rechts = positiv = größer
+        const dx = lastX - clientX; // Skala nach links ziehen (= nach rechts scrollen) -> größer
         lastX = clientX;
         lastTime = now;
 
         const speedPxPerMs = Math.abs(dx) / dt;
         const speedMult = Math.min(8, 1 + speedPxPerMs * 2.5);
 
-        wheelOffsetPx += dx;
+        wheelOffsetPx -= dx;
         wheelVelocity = dx * 0.85;
         const deltaVal = dx * getDynamicStep(wheelFloat, speedMult) * 0.35;
         updateWheelUI(wheelFloat + deltaVal);
@@ -168,7 +168,7 @@
 
         const clamped = Math.max(-80, Math.min(80, rawDelta));
         const speedMult = Math.min(6, 1 + Math.abs(clamped) * 0.05);
-        wheelOffsetPx += clamped * 0.6;
+        wheelOffsetPx -= clamped * 0.6;
         const deltaVal = (clamped * 0.18) * getDynamicStep(wheelFloat, speedMult);
         updateWheelUI(wheelFloat + deltaVal);
       }, { passive: false });
