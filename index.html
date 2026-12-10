@@ -930,7 +930,7 @@ ${avoidList ? `Vermeide diese Wörter: ${avoidList}` : ''}`;
       const players = Object.values(room.players || {}).sort((a, b) => a.joinedAt - b.joinedAt);
 
       root.innerHTML = `
-        <div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-6 animate-pop">
+        <div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-6">
           <!-- Left: QR & Settings -->
           <div class="lg:col-span-5 game-card-lg rounded-3xl p-6 flex flex-col items-center text-center">
             <span class="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3">QR-Code scannen</span>
