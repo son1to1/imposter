@@ -1,0 +1,5022 @@
+{
+  "geografie": [
+    {
+      "normal": "Wie viele Zeitzonen gibt es auf der Erde (Standard-Zeitzonen)?",
+      "impostor": "Wie viele Buchstaben hat das griechische Alphabet?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist der Eiffelturm inklusive Antenne (in Metern)?",
+      "impostor": "Wie lang war die Titanic ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie groß ist die Fläche Russlands (in Millionen km²)?",
+      "impostor": "Wie groß ist die Fläche Südamerikas (in Millionen km²)?",
+      "unit": "Mio. km²"
+    },
+    {
+      "normal": "Wie hoch ist der Mount Everest (in Metern)?",
+      "impostor": "Wie tief ist die tiefste bekannte Stelle im Atlantik (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Länder gehören zur Europäischen Union?",
+      "impostor": "Wie viele Knochen hat eine menschliche Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie lang ist der Nil ungefähr (in km)?",
+      "impostor": "Wie groß ist der Radius der Erde ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Bundesländer hat Deutschland?",
+      "impostor": "Wie viele Stunden schläft ein Koala pro Tag ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist die Zugspitze (in Metern)?",
+      "impostor": "Wie lang ist die Golden Gate Bridge insgesamt (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Staaten gibt es weltweit (UN-Mitglieder)?",
+      "impostor": "Wie viele Länder nehmen ungefähr an Olympischen Sommerspielen teil?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie tief ist der Marianengraben an seiner tiefsten Stelle (in Metern)?",
+      "impostor": "In welcher Höhe fliegen Verkehrsflugzeuge typischerweise (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Deutschland ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat die Türkei ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie lang ist der Rhein insgesamt (in km)?",
+      "impostor": "Wie groß ist die Luftlinie von Berlin nach Rom ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Bundesstaaten haben die USA?",
+      "impostor": "Wie viele Länder hat Europa ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie groß ist die Fläche Deutschlands ungefähr (in Tausend km²)?",
+      "impostor": "Wie groß ist die Fläche Japans ungefähr (in Tausend km²)?",
+      "unit": "Tsd. km²"
+    },
+    {
+      "normal": "Wie viele Zeitzonen umfasst Russland?",
+      "impostor": "Wie viele Spieler stehen bei einer Fußballmannschaft auf dem Platz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist der Kilimandscharo (in Metern)?",
+      "impostor": "Wie hoch ist der höchste Berg der Alpen (Mont Blanc) ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Nachbarländer hat Deutschland?",
+      "impostor": "Wie viele Planeten hatte unser Sonnensystem vor der Herabstufung Plutos?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie lang ist die Chinesische Mauer insgesamt ungefähr (in Tausend km)?",
+      "impostor": "Wie lang ist die Küstenlinie von Australien ungefähr (in Tausend km)?",
+      "unit": "Tsd. km"
+    },
+    {
+      "normal": "Wie viele Einwohner hat die Schweiz ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Österreich ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viel Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "impostor": "Aus wie viel Prozent Wasser besteht der menschliche Körper ungefähr?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie lang ist der Äquator ungefähr (in Tausend km)?",
+      "impostor": "Wie viele Kilometer legt ein Marathonläufer ungefähr zurück?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist der Burj Khalifa in Dubai (in Metern)?",
+      "impostor": "Wie hoch ist der höchste Berg im Harz (Brocken) ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Inseln gehören ungefähr zu Indonesien (in Tausend)?",
+      "impostor": "Wie viele Inseln hat das Mittelmeer insgesamt ungefähr (in Tausend)?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Länder liegen auf dem afrikanischen Kontinent?",
+      "impostor": "Wie viele Wochen hat ein Kalenderjahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie tief ist der Bodensee an seiner tiefsten Stelle (in Metern)?",
+      "impostor": "Wie hoch ist der Berliner Fernsehturm ohne Antenne ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie groß ist die Luftlinie zwischen Berlin und New York (in km)?",
+      "impostor": "Wie lang ist der Amazonas ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Berlin ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Madrid ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Länder gibt es in Südamerika?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist der Matterhorn-Gipfel (in Metern)?",
+      "impostor": "Wie tief ist der Atlantik im Durchschnitt ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Kilometer ist der Mond von der Erde entfernt (in Tausend km)?",
+      "impostor": "Wie hoch ist die Einwohnerzahl von Island ungefähr (in Tausend)?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Hauptstädte hat Südafrika?",
+      "impostor": "Wie viele Länder teilen sich den Bodensee?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie lang ist die Donau insgesamt (in km)?",
+      "impostor": "Wie groß ist die Luftlinie von München nach Kairo ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie groß ist die Fläche der Sahara ungefähr (in Millionen km²)?",
+      "impostor": "Wie groß ist die Fläche der USA ungefähr (in Millionen km²)?",
+      "unit": "Mio. km²"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Tokio (Metropolregion) ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Kanada ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie hoch ist die Freiheitsstatue inklusive Sockel (in Metern)?",
+      "impostor": "Wie hoch ist der Kölner Dom ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter unter dem Meeresspiegel liegt das Tote Meer ungefähr?",
+      "impostor": "Wie hoch ist der Berliner Fernsehturm inklusive Antenne (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Kilometer ist der Ärmelkanal an seiner schmalsten Stelle breit?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch inklusive Weisheitszähne?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Einwohner hat Australien ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Nordkorea ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie lang ist die Küste von Norwegen inklusive Fjorde ungefähr (in Tausend km)?",
+      "impostor": "Wie lang ist die gesamte Autobahnstrecke in Deutschland ungefähr (in Tausend km)?",
+      "unit": "Tsd. km"
+    },
+    {
+      "normal": "Wie viele Zeitzonen hat China offiziell?",
+      "impostor": "Wie viele Kontinente liegen komplett auf der Südhalbkugel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist der Mount Fuji in Japan (in Metern)?",
+      "impostor": "Wie hoch ist der Großglockner in Österreich (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Indien ungefähr (in Milliarden)?",
+      "impostor": "Wie viele Einwohner hat China ungefähr (in Milliarden)?",
+      "unit": "Mrd."
+    },
+    {
+      "normal": "Wie viel Prozent der Erde sind von Wüste bedeckt?",
+      "impostor": "Wie viel Prozent der Atmosphäre bestehen aus Sauerstoff?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie lang ist der Panamakanal ungefähr (in km)?",
+      "impostor": "Wie lang ist die Insel Sylt ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Inseln hat Griechenland ungefähr (in Tausend)?",
+      "impostor": "Wie viele Seen gibt es in Mecklenburg-Vorpommern ungefähr (in Tausend)?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie groß ist die Fläche von Bayern ungefähr (in Tausend km²)?",
+      "impostor": "Wie groß ist die Fläche von Irland ungefähr (in Tausend km²)?",
+      "unit": "Tsd. km²"
+    },
+    {
+      "normal": "Wie hoch ist der schiefe Turm von Pisa (in Metern)?",
+      "impostor": "Wie hoch ist das Brandenburger Tor ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Kilometer lang ist der Gotthard-Basistunnel?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Einwohner hat Frankreich ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Großbritannien ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie tief ist der Baikalsee (tiefster See der Erde) in Metern?",
+      "impostor": "Wie hoch ist der Feldberg im Schwarzwald ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Brasilien ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Nigeria ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie lang ist die Elbe insgesamt ungefähr (in km)?",
+      "impostor": "Wie groß ist die Luftlinie von Hamburg nach Mailand ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie hoch ist der K2 (zweithöchster Berg der Erde) in Metern?",
+      "impostor": "Wie hoch ist der Mount Everest ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Kantone hat die Schweiz?",
+      "impostor": "Wie viele Buchstaben hat das deutsche Alphabet (ohne Umlaute)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie groß ist die Fläche von Grönland ungefähr (in Millionen km²)?",
+      "impostor": "Wie groß ist die Fläche von Mexiko ungefähr (in Millionen km²)?",
+      "unit": "Mio. km²"
+    },
+    {
+      "normal": "Wie viele Einwohner hat New York City (Stadtgebiet) ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat London ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie hoch ist der höchste Wasserfall der Welt (Salto Ángel) in Metern?",
+      "impostor": "Wie hoch ist der Burj Khalifa ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Länder durchfließt die Donau?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie lang ist der Mississippi ungefähr (in km)?",
+      "impostor": "Wie groß ist die Breite der USA von Küste zu Küste ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Ägypten ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Vietnam ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie groß ist die Fläche der Antarktis ungefähr (in Millionen km²)?",
+      "impostor": "Wie groß ist die Fläche von Europa ungefähr (in Millionen km²)?",
+      "unit": "Mio. km²"
+    },
+    {
+      "normal": "Wie hoch liegt La Paz (Regierungssitz Boliviens) über dem Meeresspiegel (in Metern)?",
+      "impostor": "Wie hoch ist der Mount Fuji ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Inseln hat Schweden ungefähr (in Tausend)?",
+      "impostor": "Wie viele Einwohner hat die Stadt Bochum ungefähr (in Tausend)?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie lang ist der Suezkanal ungefähr (in km)?",
+      "impostor": "Wie groß ist die Luftlinie zwischen München und Stuttgart ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Italien ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Südafrika ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie groß ist die Fläche von Spanien ungefähr (in Tausend km²)?",
+      "impostor": "Wie groß ist die Fläche von Thailand ungefähr (in Tausend km²)?",
+      "unit": "Tsd. km²"
+    },
+    {
+      "normal": "Wie viele Bundesländer hat Österreich?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist der Ätna auf Sizilien ungefähr (in Metern)?",
+      "impostor": "Wie hoch ist die Zugspitze ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Einwohner hat die Stadt München ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat die Stadt Wien ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie lang ist die Grenze zwischen den USA und Kanada ungefähr (in Tausend km)?",
+      "impostor": "Wie lang ist der Nil ungefähr (in Tausend km)?",
+      "unit": "Tsd. km"
+    },
+    {
+      "normal": "Wie viele aktive Vulkane gibt es weltweit an Land ungefähr (in Hunderten)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie tief ist das Mittelmeer an seiner tiefsten Stelle (in Metern)?",
+      "impostor": "Wie hoch ist der Kilimandscharo ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Polen ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Marokko ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie groß ist die Fläche von Australien ungefähr (in Millionen km²)?",
+      "impostor": "Wie groß ist die Fläche von Brasilien ungefähr (in Millionen km²)?",
+      "unit": "Mio. km²"
+    },
+    {
+      "normal": "Wie viele Kilometer ist die Insel Rügen maximal lang?",
+      "impostor": "Wie viele Wochen hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Einwohner hat die gesamte Europäische Union ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Südamerika ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie hoch ist der Aconcagua (höchster Berg Südamerikas) in Metern?",
+      "impostor": "Wie lang ist der Amazonas ungefähr (in km)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Länder gehören zu Asien (ungefähr)?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie groß ist die Fläche des Bodensees ungefähr (in km²)?",
+      "impostor": "Wie groß ist die Fläche von Berlin ungefähr (in km²)?",
+      "unit": "km²"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Spanien ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Argentinien ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie lang ist der Jangtsekiang in China ungefähr (in km)?",
+      "impostor": "Wie groß ist der Erdradius ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie hoch liegt der Titicacasee über dem Meeresspiegel (in Metern)?",
+      "impostor": "Wie hoch ist der Großglockner ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Einwohner hat der kleinste Staat der Welt (Vatikanstadt) ungefähr?",
+      "impostor": "Wie hoch ist der Burj Khalifa ungefähr (in Metern)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie groß ist die Fläche von Frankreich (ohne Überseegebiete) ungefähr (in Tausend km²)?",
+      "impostor": "Wie groß ist die Fläche der Ukraine ungefähr (in Tausend km²)?",
+      "unit": "Tsd. km²"
+    },
+    {
+      "normal": "Wie viele Zeitzonen erstrecken sich über die gesamten USA (inkl. Alaska & Hawaii)?",
+      "impostor": "Wie viele Kontinente gibt es klassisch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Einwohner hat Mexiko ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Japan ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie lang ist der Main ungefähr (in km)?",
+      "impostor": "Wie groß ist die Luftlinie zwischen Berlin und München ungefähr (in km)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie hoch ist der Denali (höchster Berg Nordamerikas) in Metern?",
+      "impostor": "Wie hoch ist der Kilimandscharo ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Einwohner hat die Stadt Hamburg ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat die Stadt Budapest ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie groß ist die Fläche von Kanada ungefähr (in Millionen km²)?",
+      "impostor": "Wie groß ist die Fläche von China ungefähr (in Millionen km²)?",
+      "unit": "Mio. km²"
+    },
+    {
+      "normal": "Wie viele Meter hoch sind die Niagarafälle ungefähr?",
+      "impostor": "Wie hoch ist der schiefe Turm von Pisa ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Einwohner hat Schweden ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Portugal ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie lang ist der Kongo-Fluss ungefähr (in km)?",
+      "impostor": "Wie hoch ist das Matterhorn ungefähr (in Metern)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie groß ist die Fläche von Italien ungefähr (in Tausend km²)?",
+      "impostor": "Wie groß ist die Fläche von Polen ungefähr (in Tausend km²)?",
+      "unit": "Tsd. km²"
+    },
+    {
+      "normal": "Wie viele Kilometer ist die Straße von Gibraltar an der engsten Stelle breit?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Einwohner hat Südkorea ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat Kolumbien ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie tief ist die Nordsee im Durchschnitt ungefähr (in Metern)?",
+      "impostor": "Wie hoch ist die Freiheitsstatue ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie groß ist die Fläche von Indien ungefähr (in Millionen km²)?",
+      "impostor": "Wie groß ist die Fläche von Argentinien ungefähr (in Millionen km²)?",
+      "unit": "Mio. km²"
+    },
+    {
+      "normal": "Wie viele Einwohner hat die Stadt Köln ungefähr (in Millionen)?",
+      "impostor": "Wie viele Einwohner hat die Stadt Prag ungefähr (in Millionen)?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Kilometer lang ist die Luftlinie von Frankfurt nach Tokio ungefähr (in Tausend km)?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    }
+  ],
+  "wissenschaft": [
+    {
+      "normal": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "impostor": "Wie viele Länder sind Mitglied der Vereinten Nationen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie schnell ist der Schall in der Luft ungefähr (in m/s)?",
+      "impostor": "Wie hoch ist die Höchstgeschwindigkeit eines Formel-1-Autos ungefähr (in km/h)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten braucht das Licht von der Sonne bis zur Erde?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Elemente stehen im Periodensystem?",
+      "impostor": "Wie viele Minuten dauert ein durchschnittlicher Spielfilm?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie heiß ist die Oberfläche der Sonne ungefähr (in °C)?",
+      "impostor": "Wie heiß ist der innere Erdkern ungefähr (in °C)?",
+      "unit": "°C"
+    },
+    {
+      "normal": "Wie viele Chromosomen hat eine normale menschliche Zelle?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viel Prozent der Luft bestehen aus Stickstoff?",
+      "impostor": "Wie alt wird ein Mensch in Deutschland im Durchschnitt ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Blut hat ein erwachsener Mensch ungefähr im Körper?",
+      "impostor": "Wie viele Weltmeere bzw. Ozeane unterscheidet man heute meist?",
+      "unit": ""
+    },
+    {
+      "normal": "Bei wie viel Grad Celsius liegt der absolute Nullpunkt (als positive Zahl, minus X)?",
+      "impostor": "Wie viele Tage dauert eine menschliche Schwangerschaft ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Herzschläge hat ein Mensch im Ruhezustand pro Minute ungefähr?",
+      "impostor": "Wie viel Prozent der Erde sind mit Wasser bedeckt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie alt ist das Universum ungefähr (in Milliarden Jahren)?",
+      "impostor": "Wie viele Zeitzonen hat Russland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie alt ist die Erde ungefähr (in Milliarden Jahren)?",
+      "impostor": "Wie viele Sinne hat der Mensch klassischerweise?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie schnell rast die Erde um die Sonne (in km/s)?",
+      "impostor": "Wie viele Tage hat ein durchschnittlicher Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie schwer ist das menschliche Gehirn ungefähr (in Gramm)?",
+      "impostor": "Wie viel wiegt eine volle 1,5-Liter-Wasserflasche ungefähr (in Gramm)?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie schnell ist das Licht im Vakuum (in Tausend km/s)?",
+      "impostor": "Wie hoch ist der Eiffelturm ungefähr (in Metern)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Monde hat der Planet Mars?",
+      "impostor": "Wie viele Lungenflügel hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Knochen hat ein neugeborenes Baby ungefähr?",
+      "impostor": "Wie viele Meter hoch ist der Eiffelturm ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist der Siedepunkt von reinem Alkohol/Ethanol (in °C)?",
+      "impostor": "Wie viel Prozent der Luft bestehen aus Stickstoff?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer dick ist die Erdkruste unter den Kontinenten im Schnitt?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage braucht der Mond für eine Umrundung der Erde?",
+      "impostor": "Wie viele Buchstaben hat das deutsche Alphabet?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viel Prozent des menschlichen Gehirns bestehen aus Wasser?",
+      "impostor": "Wie viel Prozent der Luft bestehen aus Stickstoff?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie schnell kann ein Gepard maximal rennen (in km/h)?",
+      "impostor": "Wie schnell darf man auf deutschen Landstraßen maximal fahren (in km/h)?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Jahre lebt eine Galapagos-Riesenschildkröte oft?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser auf Meereshöhe?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Muskeln hat der menschliche Körper ungefähr?",
+      "impostor": "Wie viele Minuten hat ein halber Tag (12 Stunden)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde beträgt die Fluchtgeschwindigkeit der Erde (in Tausend km/h)?",
+      "impostor": "Wie viele Kilometer lang ist ein Marathon?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter lang ist der menschliche Darm insgesamt ungefähr?",
+      "impostor": "Wie viele Stunden sollte ein Erwachsener pro Nacht schlafen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Flügelschläge pro Sekunde schafft ein Kolibri ungefähr?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grad Celsius hat die durchschnittliche Temperatur auf dem Mars (minus X)?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie schwer ist ein ausgewachsener Blauwal ungefähr (in Tonnen)?",
+      "impostor": "Wie viele Jahre hat ein Jahrhundert?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Beine hat eine Spinne?",
+      "impostor": "Wie viele Arme hat ein Oktopus?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millimeter wachsen menschliche Fingernägel pro Monat ungefähr?",
+      "impostor": "Wie viele Hauptblutgruppen gibt es im AB0-System?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden dauert ein Tag auf dem Jupiter ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer hoch beginnt offiziell der Weltraum (Kármán-Linie)?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Herzen hat ein Oktopus?",
+      "impostor": "Wie viele Aggregatzustände lernt man klassisch in der Schule?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "impostor": "Wie viele Pokémon gab es in der allerersten Generation?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist die durchschnittliche Lebenserwartung einer Hauskatze (in Jahren)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Dezibel hat ein startender Düsenjet aus der Nähe ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein typischer Kinofilm?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Luft atmet ein Mensch pro Minute in Ruhe ungefähr ein?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauert eine Umrundung der Sonne beim Planeten Saturn?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele km/h erreicht ein Wanderfalke im Sturzflug ungefähr?",
+      "impostor": "Wie hoch ist die Höchstgeschwindigkeit eines ICE 3 ungefähr (in km/h)?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Tage überlebt ein Mensch maximal ohne Wasser ungefähr?",
+      "impostor": "Wie viele Sinne hat der Mensch klassischerweise?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grad Neigung hat die Erdachse ungefähr?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tonnen wiegt ein afrikanischer Elefantenbulle ungefähr?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Jahre ist das Aussterben der Dinosaurier ungefähr her?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch kann eine Giraffe werden?",
+      "impostor": "Wie viele Ringe hat die Olympische Flagge?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent unserer DNA teilen wir ungefähr mit Schimpansen?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauert die Schwangerschaft einer Elefantenkuh ungefähr?",
+      "impostor": "Wie viele Tage haben zwei Jahre ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer tief liegt der Erdmittelpunkt ungefähr (in Tausend km)?",
+      "impostor": "Wie viele Tage hat eine normale Arbeitswoche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zähne hat ein ausgewachsener Hund?",
+      "impostor": "Wie viele Kilometer ist ein Marathon lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele bekannte Monde hat der Planet Jupiter ungefähr?",
+      "impostor": "Wie viele Jahre hat ein Jahrhundert?",
+      "unit": ""
+    },
+    {
+      "normal": "Bei wie viel Grad Celsius schmilzt reines Eisen ungefähr?",
+      "impostor": "Wie viele Gramm wiegt eine 1,5-Liter-Wasserflasche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauert ein Jahr auf dem Planeten Merkur?",
+      "impostor": "Wie viele Tasten hat ein Standard-Klavier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grad Celsius herrschen im Schnitt auf der Oberfläche der Venus?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele bekannte Monde hat der Planet Saturn ungefähr?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauert ein Jahr auf dem Planeten Mars?",
+      "impostor": "Wie viele Tage haben zwei Erdenjahre ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent des Universums bestehen ungefähr aus normaler sichtbarer Materie?",
+      "impostor": "Wie viele Finger hat eine menschliche Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter pro Sekunde beträgt die Erdbeschleunigung (g) ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde beträgt die Umlaufgeschwindigkeit der ISS ungefähr (in Tausend km/h)?",
+      "impostor": "Wie viele Buchstaben hat das deutsche Alphabet?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer über der Erde kreist die Raumstation ISS ungefähr?",
+      "impostor": "Wie viele Meter lang ist eine normale Leichtathletik-Laufbahn?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden dauert eine Umrundung der Erde für die ISS (in Minuten)?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milliarden Sterne gibt es in unserer Milchstraße mindestens ungefähr?",
+      "impostor": "Wie viele Länder sind in der UNO?",
+      "unit": ""
+    },
+    {
+      "normal": "Bei wie viel Grad Celsius schmilzt reines Gold ungefähr?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": ""
+    },
+    {
+      "normal": "Bei wie viel Grad Celsius wird Stickstoff flüssig (als positive Zahl, minus X)?",
+      "impostor": "Wie viele Länder gibt es auf der Welt ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre braucht der Planet Neptun für eine Umrundung der Sonne?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Halswirbel hat eine Giraffe?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt kann ein Grönlandhai ungefähr werden?",
+      "impostor": "Wie viele Meter lang ist eine Stadion-Laufbahn?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell kann ein Schwertfisch schwimmen ungefähr?",
+      "impostor": "Wie schnell darf man auf deutschen Landstraßen maximal fahren (in km/h)?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Stunden am Tag schläft ein Löwe ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter weit kann ein Känguru mit einem Satz springen ungefähr?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Beine hat ein Tausendfüßler im Durchschnitt tatsächlich ungefähr?",
+      "impostor": "Wie viele Jahre hat ein Jahrhundert?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauert die Brutzeit eines Hühnereis?",
+      "impostor": "Wie viele Punkte braucht man beim Badminton für einen Satz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Wasser kann ein Kamel auf einmal trinken ungefähr?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter tief kann ein Kaiserpinguin tauchen ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde erreicht eine gewöhnliche Stubenfliege ungefähr?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Herzen hat ein Regenwurm (Herzbögen)?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Augen hat eine Honigbiene insgesamt (inkl. Punktaugen)?",
+      "impostor": "Wie viele Sinne hat der Mensch klassischerweise?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauert es, bis eine normale Plastikflasche im Meer zersetzt ist ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent des weltweiten Wassers sind Süßwasser?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Dezibel erreicht der Gesang eines Blauwals ungefähr?",
+      "impostor": "Wie viele Länder sind in der UNO?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch ist der höchste Baum der Welt (Hyperion, Mammutbaum) ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Jahre alt sind die ältesten bekannten Fossilien von Haien ungefähr?",
+      "impostor": "Wie viele Meter lang ist eine Leichtathletik-Laufbahn?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zähne hat eine normale Garten-Weinbergschnecke ungefähr (in Tausend)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grad Celsius hat kochendes Wasser auf dem Gipfel des Mount Everest ungefähr?",
+      "impostor": "Wie viel Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden dauert ein Tag auf der Venus (in Erdtagen)?",
+      "impostor": "Wie viele Tage hat ein halbes Jahr plus 2 Monate?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millimeter lang ist die kleinste bekannte Froschart der Welt ungefähr?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell kann ein Strauß laufen ungefähr?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent der bekannten Tierarten auf der Erde sind Insekten ungefähr?",
+      "impostor": "Wie viel Prozent der Luft bestehen aus Stickstoff?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Liter Honig produziert eine einzelne Biene in ihrem Leben (in Gramm)?",
+      "impostor": "Wie viele Kontinente liegen komplett auf der Südhalbkugel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre lebt eine gewöhnliche Stubenfliege (in Tagen)?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer hoch reicht die Troposphäre (Wetter-Schicht) über Deutschland ungefähr?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Tonnen Plastik gelangen jedes Jahr ungefähr in die Weltmeere?",
+      "impostor": "Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grad Celsius hat flüssiges Magma im Schnitt ungefähr?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter lang kann ein Riesenkalmar inklusive Tentakeln werden ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zähne hat ein ausgewachsener Krokodil-Kiefer ungefähr?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre kann ein Elefant in freier Wildbahn alt werden ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent des weltweiten Sauerstoffs produzieren die Ozeane ungefähr?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Kilometer entfernt ist der nächste Stern (Proxima Centauri) in Lichtjahren?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Volt erzeugt ein elektrischer Aal maximal ungefähr?",
+      "impostor": "Wie hoch ist der Burj Khalifa ungefähr (in Metern)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauert die Entwicklung einer Raupe zum Schmetterling in der Puppe meist?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Wasser speichert ein ausgewachsener Baobab-Baum (Affenbrotbaum) in Tausend Litern?",
+      "impostor": "Wie viele Jahre hat ein Jahrhundert?",
+      "unit": ""
+    }
+  ],
+  "geschichte": [
+    {
+      "normal": "In welchem Jahr fiel die Berliner Mauer?",
+      "impostor": "In welchem Jahr erschien der erste Game Boy von Nintendo?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr fand die erste bemannte Mondlandung statt?",
+      "impostor": "In welchem Jahr fand das legendäre Woodstock-Festival statt?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr begann der Zweite Weltkrieg?",
+      "impostor": "In welchem Jahr kam der Film 'Vom Winde verweht' ins Kino?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr entdeckte Christoph Kolumbus Amerika?",
+      "impostor": "In welchem Jahr erfand Johannes Gutenberg den Buchdruck ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr sank die Titanic?",
+      "impostor": "In welchem Jahr begann der Erste Weltkrieg?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der Euro als Bargeld eingeführt?",
+      "impostor": "In welchem Jahr kam der erste 'Herr der Ringe'-Film ins Kino?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre stand die Berliner Mauer?",
+      "impostor": "Wie viele Tage hat der Februar in einem normalen Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr begann die Französische Revolution?",
+      "impostor": "In welchem Jahr wurde George Washington der erste US-Präsident?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauerte der Hundertjährige Krieg tatsächlich?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das Grundgesetz der Bundesrepublik Deutschland verabschiedet?",
+      "impostor": "In welchem Jahr wurde die NATO gegründet?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr erfolgte die deutsche Wiedervereinigung?",
+      "impostor": "In welchem Jahr gewann Deutschland die Fußball-WM in Italien?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das erste iPhone vorgestellt?",
+      "impostor": "In welchem Jahr erschien das erste Spiel von Assassin's Creed?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre war Angela Merkel deutsche Bundeskanzlerin?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die Unabhängigkeitserklärung der USA unterzeichnet?",
+      "impostor": "In welchem Jahr begann die Französische Revolution ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr brach der Vesuv aus und zerstörte Pompeji?",
+      "impostor": "Wie alt wird ein Mensch in Deutschland im Durchschnitt ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele US-Präsidenten gab es bis heute ungefähr?",
+      "impostor": "Wie viele Chromosomen hat eine menschliche Zelle?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die Europäische Union durch den Vertrag von Maastricht gegründet?",
+      "impostor": "In welchem Jahr erschien das erste Pokémon-Spiel in Japan?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauerte der Kalte Krieg ungefähr?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr begann die Corona-Pandemie in Deutschland (erster Lockdown)?",
+      "impostor": "In welchem Jahr erschien die PlayStation 5?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt wurde Königin Elisabeth II.?",
+      "impostor": "Wie viele Jahre hat fast ein ganzes Jahrhundert?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die Bundesrepublik Deutschland gegründet?",
+      "impostor": "In welchem Jahr erschien George Orwells Roman '1984'?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre regierte Kaiser Augustus ungefähr das Römische Reich?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das World Wide Web öffentlich zugänglich gemacht?",
+      "impostor": "In welchem Jahr löste sich die Sowjetunion auf?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer lang war die Berliner Mauer insgesamt ungefähr?",
+      "impostor": "Wie viele Pokémon gab es in der ersten Generation?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr fand die erste Fußball-Weltmeisterschaft statt?",
+      "impostor": "In welchem Jahr begann die Weltwirtschaftskrise (Schwarzer Freitag)?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde Martin Luther King Jr. ermordet?",
+      "impostor": "In welchem Jahr fand die erste bemannte Mondlandung statt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauerte der Dreißigjährige Krieg?",
+      "impostor": "Wie viele Tage hat der April?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das Deutsche Kaiserreich gegründet?",
+      "impostor": "In welchem Jahr wurde das Telefon von Alexander Graham Bell patentiert?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr ereignete sich die Nuklearkatastrophe von Tschernobyl?",
+      "impostor": "In welchem Jahr kam 'Zurück in die Zukunft' in die Kinos?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Menschen betraten bisher insgesamt die Mondoberfläche?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr schafften die USA die Sklaverei offiziell ab?",
+      "impostor": "In welchem Jahr erschien 'Alice im Wunderland'?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der Buchdruck von Gutenberg ungefähr erfunden?",
+      "impostor": "In welchem Jahr endete das Mittelalter ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauerte die Kubakrise 1962?",
+      "impostor": "Wie viele Karten hat eine Farbe im Poker-Kartenspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die UNO (Vereinte Nationen) gegründet?",
+      "impostor": "In welchem Jahr endete der Zweite Weltkrieg?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der Suezkanal eröffnet?",
+      "impostor": "In welchem Jahr wurde das Deutsche Kaiserreich gegründet?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre lang war Nelson Mandela im Gefängnis?",
+      "impostor": "Wie viele Länder gehören zur Europäischen Union?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde Albert Einstein geboren?",
+      "impostor": "In welchem Jahr wurde die Glühbirne von Edison patentiert?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr kam es zu den Anschlägen vom 11. September?",
+      "impostor": "In welchem Jahr wurde Wikipedia gegründet?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauerte die Weimarer Republik?",
+      "impostor": "Wie viele Jahre dauert eine normale Schulzeit bis zum Abitur ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das Römische Reich in West- und Ostrom geteilt?",
+      "impostor": "Wie viele Tage hat ein Jahr ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die erste Eisenbahn in Deutschland (Nürnberg–Fürth) eröffnet?",
+      "impostor": "In welchem Jahr wurde die Fotografie (Daguerreotypie) erfunden?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das Frauenwahlrecht in Deutschland eingeführt?",
+      "impostor": "In welchem Jahr endete der Erste Weltkrieg?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre lang war Helmut Kohl Bundeskanzler?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der erste künstliche Satellit (Sputnik 1) gestartet?",
+      "impostor": "In welchem Jahr wurde der erste James-Bond-Film gedreht?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die erste deutsche Autobahn eröffnet?",
+      "impostor": "In welchem Jahr fand die erste Fußball-WM statt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre vor Christus wurde Julius Cäsar ermordet?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die Freiheitsstatue in New York eingeweiht?",
+      "impostor": "In welchem Jahr wurde der Eiffelturm fertiggestellt?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr erschien das erste Harry-Potter-Buch?",
+      "impostor": "In welchem Jahr kam der Film 'Titanic' in die Kinos?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauerte die Herrschaft von Napoleon als Kaiser ungefähr?",
+      "impostor": "Wie viele Jahre hat ein Jahrzehnt?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr flog der erste Mensch (Juri Gagarin) ins All?",
+      "impostor": "In welchem Jahr wurde die Berliner Mauer gebaut?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr veröffentlichte Martin Luther seine 95 Thesen?",
+      "impostor": "In welchem Jahr malte Leonardo da Vinci die Mona Lisa ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde Karl der Große zum Kaiser gekrönt?",
+      "impostor": "Wie hoch ist der Burj Khalifa ungefähr (in Metern)?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr fiel Konstantinopel an das Osmanische Reich?",
+      "impostor": "In welchem Jahr erfand Gutenberg ungefähr den Buchdruck?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der Westfälische Frieden geschlossen?",
+      "impostor": "In welchem Jahr wurde Isaac Newton ungefähr geboren?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr fand der Wiener Kongress statt?",
+      "impostor": "In welchem Jahr verlor Napoleon die Schlacht bei Waterloo?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die Deutsche Mark (D-Mark) eingeführt?",
+      "impostor": "In welchem Jahr wurde der Staat Israel gegründet?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr fand die erste Mondumrundung (Apollo 8) statt?",
+      "impostor": "In welchem Jahr war die Studentenbewegung '68er'?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde Nelson Mandela Präsident von Südafrika?",
+      "impostor": "In welchem Jahr erschien die erste Sony PlayStation in Japan?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die DDR offiziell gegründet?",
+      "impostor": "In welchem Jahr wurde die Volksrepublik China ausgerufen?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr fand das Wunder von Bern (WM-Sieg Deutschlands) statt?",
+      "impostor": "In welchem Jahr wurde die erste Disneyland-Anlage eröffnet?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde John F. Kennedy ermordet?",
+      "impostor": "In welchem Jahr hielt Martin Luther King seine 'I Have a Dream'-Rede?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr endete der Vietnamkrieg?",
+      "impostor": "In welchem Jahr wurde Microsoft gegründet?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der erste Computer (Zuse Z3) vorgestellt?",
+      "impostor": "In welchem Jahr begann der Zweite Weltkrieg ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr fand die Revolution von 1848 (Märzrevolution) statt?",
+      "impostor": "In welchem Jahr erschien das Kommunistische Manifest?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die Magna Carta in England unterzeichnet?",
+      "impostor": "Wie lang ist der Rhein insgesamt ungefähr (in km)?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr erreichte Roald Amundsen als erster Mensch den Südpol?",
+      "impostor": "In welchem Jahr sank die Titanic?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr bestiegen Edmund Hillary und Tenzing Norgay erstmals den Mount Everest?",
+      "impostor": "In welchem Jahr wurde Königin Elisabeth II. gekrönt?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr begann der Bau des Kölner Doms?",
+      "impostor": "Wie lang ist der Rhein insgesamt ungefähr (in km)?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der Kölner Dom endlich fertiggestellt?",
+      "impostor": "In welchem Jahr patentierte Carl Benz das erste Auto?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr erfanden die Gebrüder Wright das erste Motorflugzeug?",
+      "impostor": "In welchem Jahr gewann Marie Curie ihren ersten Nobelpreis?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der erste Nobelpreis verliehen?",
+      "impostor": "In welchem Jahr begann das 20. Jahrhundert?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die Raumstation ISS erstmals dauerhaft besetzt?",
+      "impostor": "In welchem Jahr erschien die PlayStation 2?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde Barack Obama als erster schwarzer US-Präsident vereidigt?",
+      "impostor": "In welchem Jahr wurde WhatsApp gegründet?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr stimmte Großbritannien beim Brexit-Referendum für den EU-Austritt?",
+      "impostor": "In welchem Jahr erschien Pokémon GO?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die Berliner Luftbrücke gestartet?",
+      "impostor": "In welchem Jahr wurde die Weltgesundheitsorganisation (WHO) gegründet?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr fand der Mauerbau in Berlin statt?",
+      "impostor": "In welchem Jahr flog Juri Gagarin ins All?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der Friedensvertrag von Versailles unterzeichnet?",
+      "impostor": "In welchem Jahr wurde die Weimarer Verfassung verabschiedet?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr erfolgte die Oktoberrevolution in Russland?",
+      "impostor": "In welchem Jahr traten die USA in den Ersten Weltkrieg ein?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das Penicillin von Alexander Fleming entdeckt?",
+      "impostor": "In welchem Jahr hatte Mickey Mouse seinen ersten Filmauftritt?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr erschien Charles Darwins Werk 'Über die Entstehung der Arten'?",
+      "impostor": "In welchem Jahr begann der Amerikanische Bürgerkrieg ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die allgemeine Schulpflicht in Preußen eingeführt?",
+      "impostor": "In welchem Jahr wurde die Freiheitsstatue geplant (ca. 1717)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre lang dauerte die Herrschaft von Königin Victoria in Großbritannien?",
+      "impostor": "Wie viele Felder hat ein Schachbrett?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre regierte der Sonnenkönig Ludwig XIV. in Frankreich?",
+      "impostor": "Wie alt wird ein Mensch im Durchschnitt ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Thesen soll Martin Luther 1517 in Wittenberg angeschlagen haben?",
+      "impostor": "Wie viele Jahre hat fast ein ganzes Jahrhundert?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kreuzüge gab es insgesamt (offiziell gezählte Hauptkreuzzüge)?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauerte der Zweite Weltkrieg in Europa?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauerte der Erste Weltkrieg?",
+      "impostor": "Wie viele Jahreszeiten hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bundeskanzler hatte die Bundesrepublik Deutschland bis 2025 insgesamt?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre lang war das Römische Reich nach dem Ende der Republik ein Kaiserreich (Westrom)?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das antike Rom der Sage nach gegründet (v. Chr.)?",
+      "impostor": "Wie viele Minuten hat ein halber Tag (12 Stunden)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Weltwunder der Antike gab es?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre war Konrad Adenauer erster deutscher Bundeskanzler?",
+      "impostor": "Wie viele Bundesländer hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurden die ersten Olympischen Spiele der Neuzeit in Athen abgehalten?",
+      "impostor": "In welchem Jahr entdeckte Röntgen die Röntgenstrahlen?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde der erste Farbfilm im deutschen Fernsehen ausgestrahlt?",
+      "impostor": "In welchem Jahr erschien das Beatles-Album 'Sgt. Pepper'?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr verabschiedete man in Deutschland die Gurtpflicht auf den Vordersitzen?",
+      "impostor": "In welchem Jahr wurde Apple gegründet?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das Atomkraftwerk Fukushima durch einen Tsunami schwer beschädigt?",
+      "impostor": "In welchem Jahr erschien Minecraft offiziell (Vollversion 1.0)?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde die erste deutsche Demokratie (Weimarer Republik) ausgerufen?",
+      "impostor": "In welchem Jahr endete der Erste Weltkrieg?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre trennten die beiden Weltkriege (1918 bis 1939)?",
+      "impostor": "Wie viele Punkte braucht man im Badminton für einen Satz?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr landete der erste Mensch auf dem Mars (bzw. erster Rover Sojourner 1997)?",
+      "impostor": "In welchem Jahr erschien das erste Harry-Potter-Buch?",
+      "unit": ""
+    },
+    {
+      "normal": "In welchem Jahr wurde das Grundgesetz 75 Jahre alt?",
+      "impostor": "In welchem Jahr fand die Fußball-EM in Deutschland statt?",
+      "unit": ""
+    }
+  ],
+  "sport": [
+    {
+      "normal": "Wie viele Meter lang ist ein normales Fußballfeld ungefähr?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein reguläres Fußballspiel ohne Nachspielzeit?",
+      "impostor": "Wie viele Grad hat ein rechter Winkel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer ist ein Marathon genau lang (aufgerundet)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Hund?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie schnell war Usain Bolts 100-Meter-Weltrekord (in Sekunden)?",
+      "impostor": "Wie viele Spieler stehen beim Baseball pro Team auf dem Feld?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch hängt ein Basketballkorb (in Zentimetern)?",
+      "impostor": "Wie hoch ist der Eiffelturm (in Metern)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler stehen beim Handball pro Mannschaft auf dem Feld?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Ringe hat das olympische Symbol?",
+      "impostor": "Wie viele Spieler stehen beim Basketball pro Team auf dem Feld?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte zählt ein Touchdown im American Football (ohne Extrapunkt)?",
+      "impostor": "Wie viele Spieler stehen beim Volleyball pro Team auf dem Feld?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein reguläres Eishockeyspiel (reine Spielzeit)?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Löcher hat ein vollständiger Golfplatz?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Mannschaften spielen in der 1. Fußball-Bundesliga?",
+      "impostor": "Wie viele Löcher hat ein Standard-Golfplatz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter ist der Elfmeterpunkt vom Tor entfernt?",
+      "impostor": "Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grand-Slam-Turniere gibt es pro Jahr im Tennis?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert eine Halbzeit im Handball?",
+      "impostor": "Wie viele Tage hat der Juni?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter lang ist ein olympisches Schwimmbecken?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte braucht man mindestens, um einen Satz im Volleyball zu gewinnen?",
+      "impostor": "Wie viele Prozent sind ein Viertel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter hoch ist ein Fußballtor ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden hat ein Basketballteam Zeit für einen Angriff (Shot Clock)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Etappen hat die Tour de France normalerweise?",
+      "impostor": "Wie viele Punkte braucht man beim Badminton für einen Satzgewinn?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie oft wurde Deutschland bisher Fußball-Weltmeister der Männer?",
+      "impostor": "Wie viele Jahreszeiten hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein offizieller Fußball ungefähr?",
+      "impostor": "Wie viele Meter lang ist eine normale Laufbahn im Stadion?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte gibt es beim Darts maximal mit drei Pfeilen (eine Aufnahme)?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein NBA-Basketballspiel (reine Spielzeit)?",
+      "impostor": "Wie viele Stunden sind zwei Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter weit ist der Weltrekord im Weitsprung ungefähr?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler stehen beim Rugby Union pro Mannschaft auf dem Feld?",
+      "impostor": "Wie viele Minuten dauert eine Halbzeitpause im Fußball?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tausend Kilometer fahren die Profis bei der Tour de France ungefähr?",
+      "impostor": "Wie viele Meter hoch ist ein Basketballkorb ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte braucht man im Tischtennis für einen Satzgewinn?",
+      "impostor": "Wie viele Spieler hat eine Fußballmannschaft?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Runden dauert ein Profi-Boxkampf um die Weltmeisterschaft maximal?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter ist die Drei-Punkte-Linie in der NBA vom Korb entfernt?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tore schoss Robert Lewandowski in seiner Rekord-Bundesligasaison?",
+      "impostor": "Wie viele Kilometer ist ein Marathon lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tausend Zuschauer passen ins größte Fußballstadion Deutschlands (Signal Iduna Park)?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter breit ist ein normales Fußballtor ungefähr?",
+      "impostor": "Wie viele Minuten hat ein halber Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele km/h erreicht ein Tennisaufschlag der absoluten Weltspitze ungefähr?",
+      "impostor": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein Viertel im American Football?",
+      "impostor": "Wie viele Minuten dauert die Halbzeitpause im Fußball?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kegel stehen beim Bowling auf der Bahn?",
+      "impostor": "Wie viele Finger hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre liegen zwischen zwei Olympischen Sommerspielen?",
+      "impostor": "Wie viele Wochen hat ein Monat ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch liegt der Weltrekord im Stabhochsprung ungefähr?",
+      "impostor": "Wie viele Seiten hat ein normaler Spielwürfel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte hat man beim Bowling bei einem perfekten Spiel?",
+      "impostor": "Wie viele Meter hoch ist der Eiffelturm ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler stehen beim Wasserball pro Team im Wasser?",
+      "impostor": "Wie viele Farben hat ein Regenbogen klassisch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert eine Verlängerung im Fußball insgesamt?",
+      "impostor": "Wie viele Tage hat der September?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert eine Runde im Profi-Boxen?",
+      "impostor": "Wie viele Medaillen-Plätze gibt es auf dem Siegerpodest?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Fahrer starten normalerweise bei einem Formel-1-Rennen?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter hoch ist das Netz beim Männer-Volleyball ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter ist ein normales Eishockeyfeld lang?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Titel gewann Michael Schumacher in der Formel 1?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Yards ist ein American-Football-Feld (ohne Endzonen) lang?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein Rugbyspiel (ohne Nachspielzeit)?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein offizieller Tennisball ungefähr?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter sprintet man bei der kürzesten olympischen Laufdisziplin?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte gibt es in der Formel 1 für einen Rennsieg?",
+      "impostor": "Wie viele Prozent sind ein Viertel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Goldmedaillen gewann Schwimmer Michael Phelps insgesamt bei Olympia?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grand-Slam-Titel im Einzel gewann Novak Djokovic ungefähr?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Weltmeister-Titel holte Brasilien im Männer-Fußball?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch ist der höchste Sprungturm bei Olympia im Wasserspringen?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer fahren Formel-1-Autos in einem normalen Rennen ungefähr?",
+      "impostor": "Wie viele Meter hoch ist der Eiffelturm ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein offizieller Basketball ungefähr?",
+      "impostor": "Wie viele Muskeln hat der menschliche Körper ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte braucht man mindestens im Darts (klassisches Spiel '501'), um auf Null zu kommen?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden dauert ein 100-Meter-Freistil-Weltrekord im Schwimmen ungefähr?",
+      "impostor": "Wie viele Chromosomen hat eine menschliche Zelle?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler stehen beim American Football pro Team gleichzeitig auf dem Feld?",
+      "impostor": "Wie viele Spieler stehen beim Fußball pro Team auf dem Platz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter breit ist ein normales Tennis-Einzelfeld ungefähr?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter lang ist ein Tennisplatz insgesamt ungefähr?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter Durchmesser hat ein Basketballkorb-Ring ungefähr?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell fliegt ein Badminton-Federball beim Weltrekord-Smash ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tore schoss Gerd Müller insgesamt in der Fußball-Bundesliga?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Teams nehmen seit 2026 an einer Fußball-Weltmeisterschaft teil?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert eine Zeitstrafe im Handball?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter weit fliegt ein Skispringer beim Weltrekord im Skifliegen ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilogramm wiegt die Kugel beim Kugelstoßen der Männer ungefähr?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte zählt ein gewonnener Satz beim Tennis (Spiele bis zum Satzgewinn)?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler stehen beim Eishockey pro Mannschaft (inkl. Torwart) auf dem Eis?",
+      "impostor": "Wie viele Seiten hat ein normaler Würfel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter Durchmesser hat eine normale Dartscheibe ungefähr?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Felder (Zahlen 1 bis X) hat eine Dartscheibe?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer ist ein Ironman-Triathlon insgesamt ungefähr lang (Schwimmen + Rad + Lauf)?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer fahren Triathleten beim Ironman auf dem Fahrrad?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter weit ist der Weltrekord im Speerwurf der Männer ungefähr?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein Basketball-Viertel bei Olympia (FIBA-Regeln)?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler sitzen beim Fußball in der Bundesliga maximal auf der Ersatzbank?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Auswechslungen sind pro Team in einem normalen Fußballspiel heute erlaubt?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch ist die Latte beim Weltrekord im Hochsprung der Männer ungefähr (in cm)?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert die Halbzeitpause im Fußball?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell kann ein Eishockey-Puck beim Schlagschuss fliegen ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Ballwechsel-Punkte braucht man im Tischtennis-Satz, um zu gewinnen?",
+      "impostor": "Wie viele Spieler hat eine Fußballmannschaft?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Medaillen-Farben gibt es bei den Olympischen Spielen?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Runden fahren die Fahrer beim 24-Stunden-Rennen von Le Mans ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein Eishockey-Puck ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter lang ist eine olympische Ruderstrecke?",
+      "impostor": "Wie viele Meter sind zwei Kilometer?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein Kampf im Judo regulär?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler bilden beim Beachvolleyball ein Team?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauert das älteste Tennisturnier der Welt (Wimbledon) ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden dauert ein 100-Meter-Lauf bei einem sehr schnellen Hobbysportler ungefähr?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter Abstand hat man beim Darts von der Abwurflinie bis zur Scheibe (in cm)?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Weltmeistertitel holte Lewis Hamilton in der Formel 1 bisher?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte bekommt man beim Basketball für einen Wurf hinter der Linie?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler stehen beim Feldhockey pro Mannschaft auf dem Platz?",
+      "impostor": "Wie viele Spieler stehen beim Fußball pro Mannschaft auf dem Platz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre beträgt das Mindestalter für die Teilnahme an der Tour de France (ungefähr)?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer ist ein Halbmarathon lang (aufgerundet)?",
+      "impostor": "Wie viele Punkte braucht man beim Badminton für einen Satz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Runden hat ein typischer Formel-1-Grand-Prix im Durchschnitt ungefähr?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden darf ein Boxer nach einem Niederschlag maximal am Boden bleiben?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter ist der Strafraum im Fußball ungefähr tief (von der Torlinie)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Teams spielen in der nordamerikanischen Basketball-Liga NBA?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    }
+  ],
+  "kultur": [
+    {
+      "normal": "Wie viele Tasten hat ein Standard-Klavier?",
+      "impostor": "Wie viele Sternbilder erkennt die Internationale Astronomische Union offiziell an?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Felder hat ein Schachbrett?",
+      "impostor": "Wie viele Bit hat ein modernes 64-Bit-Betriebssystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert der Film 'Titanic' ungefähr?",
+      "impostor": "Wie viele Länder sind in der UNO?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Saiten hat eine normale akustische Gitarre?",
+      "impostor": "Wie viele Seiten hat ein normaler Würfel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Karten hat ein komplettes Poker-Kartendeck (ohne Joker)?",
+      "impostor": "Wie viele Wochen hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Filme gibt es in der Hauptreihe von 'Harry Potter'?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Episoden hat die Serie 'Breaking Bad' insgesamt?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Buchstaben hat das deutsche Alphabet (ohne Umlaute und ß)?",
+      "impostor": "Wie viele Tage braucht der Mond für eine Erdumrundung ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden dauert ein typischer Popsong im Radio ungefähr?",
+      "impostor": "Wie viele Länder gibt es auf der Welt ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Figuren stehen beim Schach zu Beginn insgesamt auf dem Brett?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch inklusive Weisheitszähne?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Staffeln hatte die Serie 'Game of Thrones'?",
+      "impostor": "Wie viele Beine hat eine Spinne?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bilder pro Sekunde (FPS) hat ein klassischer Kinofilm?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein durchschnittlicher Film im Kino?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bücher gehören zur ursprünglichen 'Herr der Ringe'-Trilogie?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Saiten hat eine Geige (Violine)?",
+      "impostor": "Wie viele Räder hat ein Auto?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert eine Folge einer typischen Sitcom (z. B. Friends)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Oscars gewann der Film 'Titanic' insgesamt?",
+      "impostor": "Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert 'Avengers: Endgame' ungefähr?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bände hat die ursprüngliche 'Harry Potter'-Buchreihe?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Episoden hatte die Kult-Sitcom 'Friends' insgesamt?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Mitglieder hatte die Band 'The Beatles'?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre lang lief die Serie 'The Simpsons' bis 2026 ungefähr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert der erste 'Herr der Ringe'-Film (Kinofassung) ungefähr?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Teile hat die Hauptreihe der 'Star Wars'-Skywalker-Saga?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Dollar spielte 'Avatar' (2009) weltweit ungefähr ein (in Hunderten Millionen)?",
+      "impostor": "Wie viele Tage hat der Februar im Schaltjahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Saiten hat ein klassischer Konzert-E-Bass normalerweise?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele weiße Tasten hat ein Standard-Klavier?",
+      "impostor": "Wie viele Wochen hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele schwarze Tasten hat ein Standard-Klavier?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch inklusive Weisheitszähne?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Karten hat ein klassisches deutsches Skatblatt?",
+      "impostor": "Wie viele Figuren stehen beim Schach zu Beginn auf dem Brett?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Karten hat ein komplettes UNO-Spiel ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt war Wolfgang Amadeus Mozart, als er starb?",
+      "impostor": "Wie viele Tage hat ein Monat ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sinfonien hat Ludwig van Beethoven vollendet?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Seiten hat das Buch 'Harry Potter und der Stein der Weisen' (deutsche Ausgabe) ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Hauptrollen gibt es in der Serie 'Haus des Geldes' (erste Staffel, Räuberteam inkl. Professor)?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert der Film 'Oppenheimer' ungefähr?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre war der Maler Pablo Picasso alt, als er starb?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Farben hat ein klassischer Zauberwürfel (Rubik's Cube)?",
+      "impostor": "Wie viele Seiten hat ein normaler Spielwürfel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele kleine Felder hat ein Standard-Rubik's-Cube insgesamt auf allen 6 Seiten?",
+      "impostor": "Wie viele Länder liegen auf dem afrikanischen Kontinent?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Länder nehmen im Finale des Eurovision Song Contest (ESC) normalerweise teil?",
+      "impostor": "Wie viele Buchstaben hat das deutsche Alphabet?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein durchschnittliches Musikalbum heute ungefähr?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Filme gibt es im Marvel Cinematic Universe (MCU) bis 2025 ungefähr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Staffeln hat die Serie 'Stranger Things' insgesamt?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele James-Bond-Kinofilme (offizielle EON-Reihe) gab es bis 2025?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Platten verkaufte Michael Jacksons Album 'Thriller' ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter hoch ist das berühmte Gemälde 'Mona Lisa' ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Buchstaben hat das längste Wort im Duden ungefähr?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Notenlinien hat ein normales Notensystem?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Halbtöne umfasst eine Oktave in der westlichen Musik?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert der Film 'Der Pate' (Teil 1) ungefähr?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Staffeln hatte die Serie 'The Office' (US-Version)?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Oscars gewann die 'Herr der Ringe'-Trilogie insgesamt?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Episoden hat die erste Staffel von 'Squid Game'?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Teilnehmer starten in der Serie 'Squid Game' im Spiel?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein durchschnittliches Konzert einer bekannten Band ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Streams braucht ein Song auf Spotify ungefähr für 100.000 Euro Umsatz (in Mio.)?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bände hat die beliebte Manga-Reihe 'One Piece' schon übertroffen (ungefähr)?",
+      "impostor": "Wie viele Jahre hat ein Jahrhundert?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Folgen hat der Anime 'Naruto' (ohne Shippuden) ungefähr?",
+      "impostor": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert eine klassische Anime-Episode ungefähr?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt war Kurt Cobain (und andere im 'Klub 27'), als er starb?",
+      "impostor": "Wie viele Länder gehören zur Europäischen Union?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Dollar kostete die Produktion von 'Avatar: The Way of Water' ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert der längste Song von Queen ('Bohemian Rhapsody')?",
+      "impostor": "Wie viele Seiten hat ein normaler Würfel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler braucht man mindestens für eine klassische Runde 'Mensch ärgere Dich nicht'?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Felder hat das Spielfeld von Monopoly insgesamt?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Karten gibt es im Spiel 'Die Siedler von Catan' (Rohstoffkarten insgesamt ungefähr)?",
+      "impostor": "Wie viele Minuten dauert ein Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein echter Oscar (Academy Award Statue) ungefähr (in Hunderten Gramm)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter groß ist eine echte Oscar-Statue ungefähr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre existierte die Band 'The Beatles' insgesamt ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tasten hat ein kleines Kinder-Keyboard oder 2-Oktaven-MIDI-Keyboard ungefähr?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Mal wurde das Buch 'Der kleine Prinz' weltweit ungefähr verkauft?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sprachen gibt es weltweit ungefähr (in Tausend)?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Buchstaben hat das griechische Alphabet?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Buchstaben hat das kyrillische (russische) Alphabet?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Werke (Dramen) hat William Shakespeare ungefähr geschrieben?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert die längste bekannte Oper von Richard Wagner ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Beats per Minute (BPM) hat ein typischer House- oder Techno-Track ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein durchschnittlicher Kinofilm?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Beats per Minute (BPM) hat ein typischer Hip-Hop-Beat ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Euro kostete das teuerste jemals versteigerte Gemälde ('Salvator Mundi') ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauerte der Bau der Sagrada Família in Barcelona bisher schon (seit 1882)?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Filme hat Regisseur Quentin Tarantino bis 2025 als Hauptfilme gezählt?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert der Animationsfilm 'Der König der Löwen' (1994) ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Hauptcharaktere (Freunde) gibt es in der Serie 'How I Met Your Mother'?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Episoden hat die Serie 'Sherlock' (BBC) pro Staffel?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Staffeln hatte die Serie 'The Big Bang Theory'?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein durchschnittliches Hörbuch eines normalen Romans (in Stunden)?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bilder (Frames) malt man für eine Sekunde klassischer Hand-Zeichentrickfilm?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Saiten hat eine klassische Konzertharfe ungefähr?",
+      "impostor": "Wie viele Chromosomen hat eine menschliche Zelle?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Löcher hat eine normale Blockflöte (inkl. Daumenloch)?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein durchschnittlicher Podcast in Deutschland ungefähr?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauert das berühmte Musikfestival 'Wacken Open Air' regulär?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tausend Besucher kommen jährlich zum 'Wacken Open Air' ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Filme gibt es in der 'Fast & Furious'-Hauptreihe bis 2025?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert 'Interstellar' ungefähr?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt war Beethoven, als er seine 9. Sinfonie fertigstellte?",
+      "impostor": "Wie viele Wochen hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Steine hat ein normales Domino-Spiel (Doppel-Sechs)?",
+      "impostor": "Wie viele Tage hat der Februar in einem normalen Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Felder hat ein Dame-Brett (internationales 10x10-Brett)?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Karten erhält jeder Spieler am Anfang beim Skat?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Punkte ist der Buchstabe 'Q' oder 'Y' beim deutschen Scrabble wert?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert der Film 'Inception' ungefähr?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Mitglieder hat das Orchester der Berliner Philharmoniker ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre liegt der Urheberrechtsschutz in Deutschland nach dem Tod des Autors?",
+      "impostor": "Wie viele Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "unit": ""
+    }
+  ],
+  "technik": [
+    {
+      "normal": "Wie viele Zeichen durfte ein Tweet auf Twitter ursprünglich maximal haben?",
+      "impostor": "Wie viele Minuten dauert ein sehr langer Kinofilm?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden Video-Material werden jede Minute auf YouTube hochgeladen ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bytes sind ein Kilobyte (im binären System)?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Exemplare hat das meistverkaufte Videospiel (Minecraft) verkauft?",
+      "impostor": "Wie viele Meter hoch ist der Eiffelturm ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tasten hat eine normale deutsche PC-Tastatur ungefähr?",
+      "impostor": "Wie viele Kilometer hoch beginnt der Weltraum?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Megapixel hat die Hauptkamera eines aktuellen iPhone Pro ungefähr?",
+      "impostor": "Wie viele Stunden sind zwei Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Abonnenten hat der größte YouTube-Kanal (MrBeast) ungefähr?",
+      "impostor": "Wie viele Meter hoch ist der Eiffelturm ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden lang durfte ein YouTube Short ursprünglich maximal sein?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Volt hat eine normale deutsche Haushalts-Steckdose?",
+      "impostor": "Wie viele Stunden sind 10 Tage ungefähr?",
+      "unit": "V"
+    },
+    {
+      "normal": "Wie viele Milliarden Menschen nutzen weltweit ungefähr das Internet?",
+      "impostor": "Wie viele Kontinente hat die Erde ungefähr?",
+      "unit": "Mrd."
+    },
+    {
+      "normal": "Wie viele Spieler landen maximal in einer normalen Runde Fortnite Battle Royale?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bits bilden ein Byte?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Exemplare verkaufte 'Grand Theft Auto V' (GTA 5) ungefähr?",
+      "impostor": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Hertz (Hz) hat der Strom aus einer deutschen Steckdose?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Hertz (Hz) Bildwiederholrate haben typische Gaming-Monitore heute mindestens?",
+      "impostor": "Wie viele Minuten dauert ein sehr langer Kinofilm?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gigabytes (GB) Speicherplatz hat ein aktuelles Basis-iPhone mindestens?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Pixel hoch ist ein Full-HD-Monitor (1920 x X)?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Pixel breit ist ein 4K-UHD-Monitor ungefähr (in Tausend)?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millisekunden (ms) Ping hat eine gute Glasfaser-Internetleitung in Deutschland ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zeichen lang ist eine normale SMS maximal?",
+      "impostor": "Wie viele Minuten dauert ein sehr langer Kinofilm?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Pokémon gab es in der allerersten Generation (Rot/Blau)?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Pokémon gibt es mittlerweile insgesamt über alle Generationen ungefähr?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Blöcke hoch kann man in Minecraft (seit Update 1.18) ungefähr insgesamt bauen?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Items passen maximal in einen normalen Minecraft-Stack?",
+      "impostor": "Wie viele Felder hat ein Schachbrett?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Herzen (volle Lebenspunkte) hat ein Spieler in Minecraft standardmäßig?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler kämpfen bei League of Legends oder Valorant insgesamt in einem Match (beide Teams)?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Konsolen verkaufte die PlayStation 2 (meistverkaufte Konsole) ungefähr?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Konsolen verkaufte die Nintendo Switch ungefähr?",
+      "impostor": "Wie viele Pokémon gab es in der ersten Generation?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden dauert es, bis eine normale Webseite bei gutem WLAN geladen ist?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Watt Leistung verbraucht ein moderner High-End-Gaming-PC unter Volllast ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Watt verbraucht ein normales Smartphone beim Schnellladen ungefähr?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milliamperestunden (mAh) hat ein moderner Smartphone-Akku ungefähr (in Tausend)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milliarden aktive Nutzer hat YouTube weltweit ungefähr im Monat?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milliarden aktive Nutzer hat WhatsApp weltweit ungefähr?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milliarden Suchanfragen verarbeitet Google ungefähr pro Tag?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Buchstaben/Zeichen hat eine Standard-IPv4-Adresse (Anzahl der Zahlenblöcke)?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Ziffern hat eine normale Handy-PIN meistens?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grad Celsius darf eine moderne PC-CPU unter Volllast maximal ungefähr warm werden?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gigabyte (GB) RAM haben moderne Gaming-PCs heute typischerweise?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter Diagonale hat ein 27-Zoll-Monitor ungefähr?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt ist das Unternehmen Apple ungefähr (gegründet 1976)?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt ist Google ungefähr (gegründet 1998)?",
+      "impostor": "Wie viele Länder gehören zur Europäischen Union?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Dollar kostete die Entwicklung von 'Cyberpunk 2077' (inkl. Marketing) ungefähr?",
+      "impostor": "Wie viele Meter hoch ist der Eiffelturm ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden dauert die Hauptstory eines durchschnittlichen Open-World-Spiels ungefähr?",
+      "impostor": "Wie viele Kilometer ist ein Marathon lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gigabyte (GB) Speicherplatz braucht ein großes modernes Spiel wie Call of Duty oft?",
+      "impostor": "Wie viele Länder gibt es auf der Welt ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tasten hat ein moderner PlayStation- oder Xbox-Controller (inkl. Schultertasten & Steuerkreuz)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre lag zwischen dem Release von GTA V und GTA VI ungefähr?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen monatliche Spieler hat Roblox ungefähr (in Hunderten Millionen)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zeichen darf ein Passwort mindestens haben, um heute als sicher zu gelten?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Ports (Anschlüsse) hat der Standard-HTTP-Datenverkehr im Internet (Portnummer)?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Ports hat der verschlüsselte HTTPS-Datenverkehr (Portnummer)?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauert es nach dem Mooreschen Gesetz ungefähr, bis sich die Transistordichte verdoppelt?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein normales modernes Smartphone ungefähr?",
+      "impostor": "Wie viele Länder gibt es auf der Welt ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt eine ultraleichte moderne Gaming-Maus ungefähr?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele DPI (Empfindlichkeit) nutzen die meisten E-Sportler in Shootern wie CS2 oder Valorant?",
+      "impostor": "Wie hoch ist der Burj Khalifa ungefähr (in Metern)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millimeter lang ist ein klassischer Kopfhörer-Klinkenstecker (Durchmesser in mm)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Pins hat ein moderner USB-C-Stecker insgesamt?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Megabit pro Sekunde (Mbit/s) hat ein typischer deutscher DSL-Standardanschluss?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gigabyte (GB) fasst eine normale einseitige Blu-ray-Disc?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Megabyte (MB) passten damals auf eine normale CD-ROM?",
+      "impostor": "Wie viele Minuten hat ein halber Tag (12 Stunden)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilobyte (KB) passten auf eine klassische 3,5-Zoll-Diskette (in Hunderten KB)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden dauert ein typischer TikTok-Clip im Durchschnitt ungefähr?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Euro kostet ein einzelner moderner KI-Rechencluster-Chip (z. B. NVIDIA H100) in Tausend Euro?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milliarden Webseiten gibt es im Internet insgesamt ungefähr?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent des weltweiten Internet-Traffics kommen ungefähr von mobilen Geräten (Handys)?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent Marktanteil hat Google Chrome bei den Webbrowsern weltweit ungefähr?",
+      "impostor": "Wie viele Felder hat ein Schachbrett?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent Marktanteil hat Android bei Smartphones weltweit ungefähr?",
+      "impostor": "Wie viel Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Farben kann ein einzelnes Pixel im 8-Bit-RGB-Farbraum pro Kanal (0 bis X) darstellen?",
+      "impostor": "Wie viele Stunden sind 10 Tage ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele E-Mails werden weltweit pro Tag ungefähr verschickt (in Milliarden)?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zeichen hat ein standardmäßiger QR-Code (Version 1, Module pro Seite)?",
+      "impostor": "Wie viele Punkte braucht man im Badminton für einen Satz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter Reichweite hat normales Bluetooth (Klasse 2, z. B. Kopfhörer) im Freien ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Satelliten nutzt das GPS-System im Orbit mindestens gleichzeitig für die weltweite Abdeckung?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter genau ist ziviles Smartphone-GPS unter freiem Himmel ungefähr?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage hält der Akku einer modernen Smartwatch (z. B. Apple Watch) im Schnitt?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden dauert es ungefähr, ein modernes Smartphone von 0 auf 100 % normal aufzuladen (in Minuten)?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Nutzer erreichte ChatGPT in den ersten zwei Monaten nach dem Start?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Programmiersprachen gehören weltweit zu den absoluten Top-Sprachen (TIOBE Top X)?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt ist das Spiel 'Tetris' ungefähr (erfunden 1984)?",
+      "impostor": "Wie viele Kilometer ist ein Marathon lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele verschiedene Formen von Spielsteinen (Tetrominos) gibt es bei Tetris?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Runden muss ein Team in Counter-Strike 2 gewinnen, um ein reguläres Match zu holen?",
+      "impostor": "Wie viele Karten hat eine Farbe im Poker-Deck?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden dauert es in Counter-Strike, bis die gelegte Bombe explodiert?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert eine durchschnittliche Partie League of Legends ungefähr?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele spielbare Champions gibt es in League of Legends ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Level kann man in der Pokémon-Hauptreihe mit einem Pokémon maximal erreichen?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Attacken kann ein Pokémon gleichzeitig maximal beherrschen?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Typen (wie Feuer, Wasser, Elektro) gibt es aktuell bei Pokémon insgesamt?",
+      "impostor": "Wie viele Löcher hat ein Golfplatz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Spieler können bei 'Among Us' maximal in einer Lobby spielen?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sekunden dauert es in Fortnite ungefähr, bis der erste Sturm schrumpft (in Minuten)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Lebenspunkte (HP) und Schildpunkte zusammen hat ein Spieler in Fortnite maximal?",
+      "impostor": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Goldmünzen braucht man bei Super Mario klassischerweise für ein Extraleben?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Fahrer treten bei einem normalen Mario-Kart-8-Rennen gegeneinander an?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sterne gibt es in 'Super Mario 64' insgesamt zu sammeln?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch ist ein Minecraft-Charakter (Steve) umgerechnet in Zentimetern?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage (in Echtzeit-Minuten) dauert ein voller Tag-Nacht-Zyklus in Minecraft?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden spielen Jugendliche in Deutschland laut Studien im Schnitt pro Woche Videospiele?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen aktive Nutzer hat Steam gleichzeitig zu Spitzenzeiten ungefähr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro kostet ein normales neues AAA-Vollpreisspiel für Konsolen heute meistens?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Euro kostet eine Nintendo Switch 2 / moderne Spielekonsole ungefähr (in Hunderten Euro)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Buchstaben hat das Wort 'Künstliche Intelligenz' ohne Leerzeichen?",
+      "impostor": "Wie viele Punkte braucht man im Badminton für einen Satz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tausend Mitarbeiter hat der Tech-Konzern Apple weltweit ungefähr?",
+      "impostor": "Wie viele Tage hat ein halbes Jahr ungefähr?",
+      "unit": ""
+    }
+  ],
+  "mensch": [
+    {
+      "normal": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "impostor": "Wie viele Länder sind Mitglied der UNO?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zähne hat ein erwachsener Mensch inklusive Weisheitszähne?",
+      "impostor": "Wie viele Figuren stehen beim Schach zu Beginn auf dem Brett?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milchzähne hat ein kleines Kind insgesamt?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Rippen hat ein Mensch insgesamt (beide Seiten zusammen)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Wirbel hat die menschliche Wirbelsäule ungefähr (inkl. Kreuz- und Steißbein)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Blut pumpt ein erwachsenes Herz ungefähr in einer Minute im Ruhezustand?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Atemzüge macht ein entspannter Erwachsener pro Minute ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist die normale Körpertemperatur eines gesunden Menschen (in °C)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch ungefähr?",
+      "unit": "°C"
+    },
+    {
+      "normal": "Wie viele Tage dauert eine menschliche Schwangerschaft im Durchschnitt?",
+      "impostor": "Wie hoch ist der Eiffelturm ungefähr (in Metern)?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Wochen dauert eine normale Schwangerschaft?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden schläft ein Mensch im Durchschnitt pro Nacht?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre seines Lebens verbringt ein Mensch insgesamt ungefähr mit Schlafen?",
+      "impostor": "Wie viele Länder gehören zur Europäischen Union?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter groß ist ein deutscher Mann im Durchschnitt ungefähr?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Zentimeter groß ist eine deutsche Frau im Durchschnitt ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Kilogramm wiegt ein durchschnittlicher erwachsener Mann in Deutschland ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "kg"
+    },
+    {
+      "normal": "Wie viele Kilogramm wiegt ein neugeborenes Baby im Schnitt ungefähr (in Hunderten Gramm)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter groß ist ein neugeborenes Baby im Schnitt?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Quadratmeter Fläche hat die Haut eines erwachsenen Menschen ungefähr?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": "m²"
+    },
+    {
+      "normal": "Wie viele Kilogramm wiegt die gesamte Haut eines Erwachsenen ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "kg"
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell ist ein menschlicher Nieser ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Haare hat ein Mensch durchschnittlich auf dem Kopf (in Tausend)?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Kopfhaare verliert ein gesunder Mensch jeden Tag im Durchschnitt?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millimeter wachsen menschliche Kopfhaare pro Monat ungefähr?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": "mm"
+    },
+    {
+      "normal": "Wie viele Milliliter Speichel produziert ein Mensch pro Tag ungefähr (in Hunderten ml)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Urin scheidet ein gesunder Erwachsener pro Tag ungefähr aus?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Geschmacksknospen hat ein Mensch ungefähr auf der Zunge (in Tausend)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Grundgeschmacksrichtungen unterscheidet der Mensch (inkl. Umami)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Lappen hat die menschliche Lunge insgesamt (links + rechts)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Herzkammern (Vorhöfe + Hauptkammern) hat das menschliche Herz?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millimeter lang ist der kleinste Knochen im menschlichen Körper (Steigbügel im Ohr)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "mm"
+    },
+    {
+      "normal": "Wie viele Zentimeter lang ist der längste Knochen im Körper (Oberschenkelknochen) ungefähr?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Knochen hat ein menschlicher Fuß?",
+      "impostor": "Wie viele Buchstaben hat das deutsche Alphabet?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein menschliches Herz ungefähr?",
+      "impostor": "Wie viele Meter hoch ist der Eiffelturm ungefähr?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Gramm wiegt die menschliche Leber ungefähr?",
+      "impostor": "Wie viele Gramm wiegt eine volle 1,5-Liter-Wasserflasche?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Milliarden Nervenzellen (Neuronen) hat das menschliche Gehirn ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "Mrd."
+    },
+    {
+      "normal": "Wie viel Prozent des gesamten Energieverbrauchs eines Menschen beansprucht allein das Gehirn?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Millionen Mal schlägt das menschliche Herz ungefähr in einem Jahr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch ungefähr?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Tausend Mal blinzelt ein Mensch ungefähr pro Tag?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Stunden dauert es ungefähr, bis eine normale Mahlzeit den Magen wieder verlassen hat?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden dauert die gesamte Verdauung einer Mahlzeit im Schnitt ungefähr?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter lang ist der menschliche Dünndarm allein ungefähr?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Liter Luft passen maximal in die Lunge eines erwachsenen Mannes?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Dezibel ist normales menschliches Schnarchen im Schnitt ungefähr laut?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre beträgt die durchschnittliche Lebenserwartung in Deutschland ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt wurde der älteste dokumentierte Mensch der Welt (Jeanne Calment)?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter groß war der größte dokumentierte Mensch der Geschichte (Robert Wadlow)?",
+      "impostor": "Wie viele Tage dauert eine menschliche Schwangerschaft ungefähr?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Sekunden kann ein untrainierter Mensch die Luft im Durchschnitt anhalten?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten hält der Weltrekord im statischen Luftanhalten unter Wasser (ohne reinen Sauerstoff)?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage überlebt ein Mensch ohne Essen im Extremfall ungefähr?",
+      "impostor": "Wie viele Wochen hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage hält der dokumentierte Weltrekord im Wachbleiben ohne Schlaf?",
+      "impostor": "Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millimeter lang ist ein menschliches Auge im Durchmesser ungefähr?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": "mm"
+    },
+    {
+      "normal": "Wie viele Stunden am Tag verbringt ein Mensch im Durchschnitt im Sitzen?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Schritte pro Tag werden von Ärzten oft als gesundes Ziel empfohlen (in Tausend)?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Kilometer legt ein durchschnittlicher Mensch zu Fuß pro Tag ungefähr zurück?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Kalorien verbraucht ein durchschnittlicher Erwachsener am Tag (in Hunderten kcal)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Schweiß verliert ein Mensch an einem normalen Tag ohne Sport ungefähr (in Hunderten ml)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Schweißdrüsen hat der menschliche Körper ungefähr?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Muskeln braucht man ungefähr im Gesicht für ein Lächeln?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter lang ist die menschliche Zunge im Durchschnitt (Spitze bis Basis)?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Tage dauert es, bis sich die oberste Hautschicht komplett erneuert hat?",
+      "impostor": "Wie viele Tage hat der Februar in einem normalen Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Monate dauert es ungefähr, bis ein komplett abgerissener Fingernagel nachgewachsen ist?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent der Weltbevölkerung sind ungefähr Linkshänder?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent der Weltbevölkerung haben ungefähr blaue Augen?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent der Weltbevölkerung haben von Natur aus rote Haare?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Blutgruppen-Kombinationen (inkl. Rhesusfaktor + / -) gibt es im AB0-System?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millimeter lang sind menschliche Wimpern im Durchschnitt?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "mm"
+    },
+    {
+      "normal": "Wie viele Tage alt werden rote Blutkörperchen im Körper ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tausend Kilometer lang sind alle Blutgefäße eines Menschen aneinandergereiht ungefähr?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": "Tsd. km"
+    },
+    {
+      "normal": "Wie viele Minuten dauert ein vollständiger Schlafzyklus (inkl. REM-Phase) ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Träume hat ein Mensch pro Nacht im Durchschnitt (auch wenn er sie vergisst)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Wörter spricht ein Mensch im Durchschnitt pro Tag ungefähr (in Tausend)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Sekunden dauert ein normales menschliches Gähnen im Schnitt?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millisekunden beträgt die normale menschliche Reaktionszeit auf ein visuelles Signal ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": "ms"
+    },
+    {
+      "normal": "Wie viele Hertz (Hz) ist die höchste Frequenz, die junge Menschen noch hören können (in Tausend Hz)?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "kHz"
+    },
+    {
+      "normal": "Wie viele Millionen Geruchszellen hat die menschliche Nase ungefähr?",
+      "impostor": "Wie viele Länder gehören zur Europäischen Union?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Paar Chromosomen hat ein Mensch?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter pro Sekunde schnell leiten schnelle Nervenfasern Signale im Körper ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milliliter Blut spendet man bei einer normalen Vollblutspende?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "ml"
+    },
+    {
+      "normal": "Wie viele Sekunden braucht ein Blutkörperchen ungefähr für eine komplette Runde durch den Körper?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent des menschlichen Körpergewichts bestehen bei Erwachsenen ungefähr aus Wasser?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent des menschlichen Körpergewichts machen die Knochen ungefähr aus?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Gelenke hat der menschliche Körper ungefähr (echte Gelenke)?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bänder und Sehnen stabilisieren ungefähr das menschliche Knie (Hauptbänder)?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden am Tag schläft ein neugeborenes Baby im Durchschnitt?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zähne brechen bei einem Kind zuerst durch (ungefähr im wievielten Lebensmonat)?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt ist ein Mensch ungefähr, wenn das Gehirn vollständig ausgereift ist?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt eine einzelne menschliche Niere ungefähr?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Liter Blut filtern die beiden Nieren zusammen ungefähr an einem Tag?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Millimeter dick ist die menschliche Hornhaut am Auge (in Zehntel Millimetern, ca. 0,5 mm -> 5)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter beträgt der durchschnittliche Kopfumfang eines Erwachsenen ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Kilogramm Druck (Beißkraft in kg) kann der menschliche Kiefer bei Backenzähnen aufbringen?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "kg"
+    },
+    {
+      "normal": "Wie viele Monate dauert es ungefähr, bis ein normal gebrochener Arm-Knochen wieder belastbar ist (in Wochen)?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Spermien enthält ein durchschnittliches Ejakulat? (alternativ: Wie viele Eizellen reifen im Leben einer Frau heran?)",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden kann man durchschnittlich konzentriert am Stück lernen (in Minuten)?",
+      "impostor": "Wie viele Minuten dauert eine Schulstunde?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent der Menschen weltweit tragen ungefähr eine Brille oder Kontaktlinsen?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Erkältungen hat ein durchschnittlicher Erwachsener ungefähr pro Jahr?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter weit fliegen Tröpfchen beim ungeschützten Husten ungefähr?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Prozent des menschlichen Gewichts bestehen aus Bakterien (Darmflora usw.)?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Kalorien verbrennt man ungefähr bei 30 Minuten lockerem Joggen?",
+      "impostor": "Wie viele Meter hoch ist der Eiffelturm ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt war der durchschnittliche Mensch in der Steinzeit (Lebenserwartung)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    }
+  ],
+  "essen": [
+    {
+      "normal": "Wie viele Kalorien hat eine normale Tafel Vollmilchschokolade (100g) ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Milliliter passen in eine klassische Getränkedose?",
+      "impostor": "Wie viele Tage hat ein Jahr ungefähr?",
+      "unit": "ml"
+    },
+    {
+      "normal": "Wie viel Prozent Kakao enthält eine typische Zartbitterschokolade?",
+      "impostor": "Wie viel Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Gramm Zucker stecken in einem Liter normaler Cola ungefähr?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Grad Celsius hat ein vorgeheizter Backofen für Tiefkühlpizza meistens?",
+      "impostor": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "unit": "°C"
+    },
+    {
+      "normal": "Wie viele Minuten kocht man ein hartgekochtes Ei ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viel Prozent Alkohol hat ein normales Pils-Bier ungefähr?",
+      "impostor": "Wie viele Sinne hat der Mensch klassischerweise?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Tassen Kaffee trinkt ein Deutscher im Schnitt pro Tag ungefähr?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Zentimeter Durchmesser hat eine normale Pizza im Restaurant ungefähr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Kalorien hat ein durchschnittlicher Big Mac ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Kalorien hat ein normaler Döner Kebab ungefähr?",
+      "impostor": "Wie viele Muskeln hat der menschliche Körper ungefähr?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein normales Hühnerei (Größe M) ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Kalorien hat eine mittelgroße Banane ungefähr?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Kalorien hat ein mittelgroßer Apfel ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Prozent Wasser enthält eine frische Salatgurke ungefähr?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser ungefähr?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent Wasser enthält eine Wassermelone ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Gramm Zucker stecken in einem 100g-Glas Nutella ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Milligramm Koffein hat eine normale Dose Red Bull (250 ml)?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "mg"
+    },
+    {
+      "normal": "Wie viele Milligramm Koffein stecken ungefähr in einer normalen Tasse Filterkaffee?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": "mg"
+    },
+    {
+      "normal": "Wie viele Liter Kaffee trinkt ein Deutscher im Durchschnitt pro Jahr ungefähr?",
+      "impostor": "Wie viele Tage hat ein halbes Jahr ungefähr?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Liter Bier trinkt ein Deutscher im Durchschnitt pro Jahr ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Kilogramm Fleisch isst ein Mensch in Deutschland im Durchschnitt pro Jahr ungefähr?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "kg"
+    },
+    {
+      "normal": "Wie viele Kilogramm Schokolade isst ein Deutscher im Durchschnitt pro Jahr ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "kg"
+    },
+    {
+      "normal": "Wie viele Kilogramm Kartoffeln isst ein Deutscher im Durchschnitt pro Jahr ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "kg"
+    },
+    {
+      "normal": "Wie viele Eier isst ein Deutscher im Durchschnitt pro Jahr ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt eine normale Tüte Kartoffelchips meistens?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Kalorien haben 100 Gramm Kartoffelchips ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Gramm Protein (Eiweiß) stecken in 100 Gramm Hähnchenbrust ungefähr?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Gramm Fett stecken in 100 Gramm normaler Butter ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Prozent Alkohol hat normaler Rot- oder Weißwein ungefähr?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent Alkohol hat klassischer Wodka meistens?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Milliliter passen in eine normale Weinflasche?",
+      "impostor": "Wie viele Minuten hat ein halber Tag (12 Stunden)?",
+      "unit": "ml"
+    },
+    {
+      "normal": "Wie viele Cent Pfand zahlt man in Deutschland auf eine Einweg-Plastikflasche oder Dose?",
+      "impostor": "Wie viele Prozent sind ein Viertel?",
+      "unit": "ct"
+    },
+    {
+      "normal": "Wie viele Cent Pfand zahlt man in Deutschland auf eine normale Mehrweg-Bierflasche?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": "ct"
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein normales Stück Würfelzucker ungefähr?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Stück Würfelzucker stecken ungefähr in einer 0,33l-Dose Cola?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten kocht man normale Spaghetti 'al dente' ungefähr?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm trockene Nudeln rechnet man pro Person für eine normale Hauptmahlzeit?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Kalorien hat eine ganze Tiefkühlpizza Salami ungefähr?",
+      "impostor": "Wie hoch ist der Burj Khalifa ungefähr (in Metern)?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Sorten Haribo-Goldbären (Farben) gibt es in einer klassischen Tüte?",
+      "impostor": "Wie viele Seiten hat ein normaler Würfel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein einzelner klassischer Nutella-Löffel (Teelöffel, ca. 15g)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Euro kostet ein Döner Kebab in Deutschland im Durchschnitt ungefähr?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Euro kostet eine Kugel Eis in einer deutschen Eisdiele im Schnitt ungefähr (in Cent, z.B. 180)?",
+      "impostor": "Wie viele Grad hat eine halbe Drehung?",
+      "unit": "ct"
+    },
+    {
+      "normal": "Wie viele Grad Celsius sollte ein normaler Kühlschrank im Inneren haben?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": "°C"
+    },
+    {
+      "normal": "Wie viele Grad Celsius hat ein normales Gefrierfach (als positive Zahl, minus X)?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Wasser werden ungefähr verbraucht, um 1 Kilogramm Rindfleisch zu produzieren (in Tausend Litern)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "Tsd. l"
+    },
+    {
+      "normal": "Wie viele Millionen Tonnen Lebensmittel landen in Deutschland pro Jahr ungefähr im Müll?",
+      "impostor": "Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?",
+      "unit": "Mio. t"
+    },
+    {
+      "normal": "Wie viele Filialen hat McDonald's in Deutschland ungefähr (in Hunderten)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Filialen hat McDonald's weltweit ungefähr (in Tausend)?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Kalorien hat ein normaler Liter Vollmilch ungefähr?",
+      "impostor": "Wie viele Muskeln hat der menschliche Körper ungefähr?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Prozent Fett hat normale deutsche Vollmilch meistens (in Zehntel Prozent, z.B. 3,5 % -> 35)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm Salz sollte ein erwachsener Mensch laut WHO maximal pro Tag essen?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Gramm Zucker empfiehlt die WHO für Erwachsene maximal pro Tag?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Sorten Käse gibt es in Frankreich angeblich mindestens ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sorten Brot gibt es laut Deutschem Brotinstitut in Deutschland ungefähr (in Tausend)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein normales deutsches Brötchen vom Bäcker ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Kalorien haben 100 Gramm gekochter weißer Reis ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Kalorien haben 100 Gramm gekochte Kartoffeln ungefähr?",
+      "impostor": "Wie viel Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Kalorien haben 100 Gramm Erdnüsse ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Milliliter passen in einen klassischen Maßkrug auf dem Oktoberfest?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": "ml"
+    },
+    {
+      "normal": "Wie viele Euro kostete eine Maß Bier auf dem Münchner Oktoberfest zuletzt ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Millionen Liter Bier werden auf dem Oktoberfest in 16 Tagen ungefähr getrunken?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": "Mio. l"
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein standardmäßiges Stück Butter aus dem Supermarkt?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Gramm Mehl sind in einer normalen Supermarkt-Packung?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Milliliter fasst ein normales kleines Espresso-Tässchen ungefähr?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": "ml"
+    },
+    {
+      "normal": "Wie viele Kalorien hat ein Glas Orangensaft (250 ml) ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Kalorien hat eine normale Portion Pommes Frites (mittel, ca. 115g) ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Prozent Kakao müssen in echter weißer Schokolade mindestens sein (Kakaobutter)?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein klassischer Snickers-Riegel ungefähr?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Kalorien hat ein normaler Snickers-Riegel ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Millimeter dick ist ein klassischer Keks wie ein Leibniz-Butterkeks (Anzahl Zähne am Rand!)?",
+      "impostor": "Wie viele Wochen hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage ist frischer Honig haltbar (in Jahren, praktisch ewig -> z.B. älteste Funde in Tausend Jahren)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Milligramm Vitamin C stecken in 100 Gramm roter Paprika ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein sehr langer Kinofilm?",
+      "unit": "mg"
+    },
+    {
+      "normal": "Wie viele Milligramm Vitamin C stecken in 100 Gramm Zitrone ungefähr?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "mg"
+    },
+    {
+      "normal": "Wie viele Gramm Eiweiß hat ein normales gekochtes Hühnerei ungefähr?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Prozent der Weltbevölkerung ernähren sich ungefähr vegetarisch?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Liter Wasser sollte ein Erwachsener laut DGE mindestens pro Tag trinken (in Dezilitern, ca. 1,5-2l -> 15-20)?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten muss eine normale Tiefkühlpizza im vorgeheizten Ofen ungefähr backen?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kalorien haben 100 Gramm Gummibärchen ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Stunden dauert es im Schnitt, bis ein Kaugummi im Magen durchwandert (nicht Jahre!)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro gibt ein deutscher Haushalt im Schnitt pro Monat für Lebensmittel aus (in Hunderten Euro)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre muss ein echter Parmigiano Reggiano (Parmesan) mindestens reifen (in Monaten)?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre reift ein klassischer Single Malt Scotch Whisky mindestens im Fass?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kalorien hat ein kleines Glas normales Bier (0,33l) ungefähr?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Kalorien hat ein normaler Berliner / Krapfen ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein normales Stück Schwarzwälder Kirschtorte ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Prozent Fruchtgehalt hat echter Orangensaft (Direktsaft)?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Sorten Eis bietet eine typische kleine italienische Eisdiele im Sommer ungefähr an?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten sollte man schwarzen Tee ziehen lassen, damit er anregend wirkt?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Grad Celsius sollte das Wasser zum Aufgießen von grünem Tee ungefähr haben?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "°C"
+    },
+    {
+      "normal": "Wie viele Gramm Kaffee braucht man ungefähr für eine große Tasse Filterkaffee?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Stück Sushi sind meistens in einer normalen Maki-Rolle?",
+      "impostor": "Wie viele Seiten hat ein normaler Würfel?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer legt ein durchschnittlicher Apfel aus Neuseeland bis nach Deutschland ungefähr zurück (in Tausend km)?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": "Tsd. km"
+    },
+    {
+      "normal": "Wie viele verschiedene Apfelsorten gibt es weltweit ungefähr (in Tausend)?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Gramm wiegt eine durchschnittliche Avocado (ohne Kern und Schale) ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Prozent Fett hat eine Avocado ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Kalorien haben 100 Gramm reine Nudeln (ungekocht) ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "kcal"
+    },
+    {
+      "normal": "Wie viele Milliliter fasst eine klassische deutsche Bierflasche (Halbe / 0,5l)?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "ml"
+    },
+    {
+      "normal": "Wie viele Gramm Zucker sind in einem normalen 150g-Becher Fruchtjoghurt oft enthalten?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Tage ist eine ungeöffnete H-Milch (haltbare Milch) bei Zimmertemperatur ungefähr haltbar (in Monaten)?",
+      "impostor": "Wie viele Seiten hat ein normaler Würfel?",
+      "unit": ""
+    }
+  ],
+  "verkehr": [
+    {
+      "normal": "Wie schnell fährt ein ICE 3 im Regelbetrieb maximal (in km/h)?",
+      "impostor": "Wie hoch ist der Eiffelturm ungefähr (in Metern)?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie schnell fliegen normale Verkehrsflugzeuge (z. B. Airbus A320) auf Reiseflughöhe (in km/h)?",
+      "impostor": "Wie hoch ist der Burj Khalifa ungefähr (in Metern)?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Passagiere passen maximal in einen Airbus A380 (in typischer Bestuhlung)?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter Spannweite hat ein Airbus A380 ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter lang ist ein ICE 4 (12-teilig) ungefähr?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie hoch ist der Berliner Fernsehturm inklusive Antenne (in Metern)?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie hoch ist der Kölner Dom (höchster Turm) ungefähr (in Metern)?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie hoch ist die Cheops-Pyramide in Gizeh heute noch ungefähr (in Metern)?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Stufen muss man im Kölner Dom bis zur Aussichtsplattform ungefähr hochsteigen?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist das Empire State Building in New York ohne Antenne ungefähr (in Metern)?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Stockwerke hat der Burj Khalifa in Dubai insgesamt (bewohnbare Etagen)?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stockwerke hat das Empire State Building?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer lang ist das gesamte Autobahnnetz in Deutschland ungefähr (in Tausend km)?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": "Tsd. km"
+    },
+    {
+      "normal": "Wie schnell darf man in Deutschland auf normalen Landstraßen (außerorts) maximal fahren (in km/h)?",
+      "impostor": "Bei wie viel Grad Celsius kocht Wasser?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie schnell darf man in Deutschland innerhalb geschlossener Ortschaften normalerweise fahren (in km/h)?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Kilometer weit kommt ein modernes Elektroauto im Schnitt mit einer Akkuladung?",
+      "impostor": "Wie viele Meter lang ist eine Leichtathletik-Laufbahn?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Liter Kraftstoff passen ungefähr in den Tank eines normalen VW Golf?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Liter Kerosin verbraucht ein großes Passagierflugzeug pro 100 km und Passagier ungefähr?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Stunden dauert ein Direktflug von Frankfurt nach New York ungefähr?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Stunden dauert ein Direktflug von Frankfurt nach Tokio ungefähr?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer lang ist der Eurotunnel (Kanaltunnel) zwischen Frankreich und England?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Meter lang ist die Golden Gate Bridge in San Francisco insgesamt (in Hunderten Metern)?",
+      "impostor": "Wie viele Länder gehören zur Europäischen Union?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch sind die beiden Pylone (Türme) der Golden Gate Bridge ungefähr (in Metern)?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie lang ist der Elbtunnel (Autobahn A7) in Hamburg ungefähr (in km)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Kilometer lang ist der längste Straßentunnel der Welt (Lærdalstunnel in Norwegen)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Meter lang ist ein gigantisches modernes Containerschiff ungefähr?",
+      "impostor": "Wie viele Meter lang ist eine Leichtathletik-Laufbahn?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter breit ist ein normaler Standard-Schiffscontainer (Breite in Dezimetern, ca. 2,4 m -> 24)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tausend Standard-Container passen auf die größten Containerschiffe der Welt?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Knoten schnell fährt ein großes Kreuzfahrtschiff ungefähr (in km/h ca. 40)?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Decks (Stockwerke) haben die größten Kreuzfahrtschiffe der Welt ungefähr?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tausend Passagiere passen auf das größte Kreuzfahrtschiff der Welt (Icon of the Seas)?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde beträgt die Richtgeschwindigkeit auf deutschen Autobahnen?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Punkte in Flensburg führen in Deutschland zum Entzug des Führerscheins?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen zugelassene PKW gibt es in Deutschland ungefähr?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Kilometer legt ein durchschnittliches Auto in Deutschland pro Jahr ungefähr zurück (in Tausend km)?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": "Tsd. km"
+    },
+    {
+      "normal": "Wie viele Meter beträgt der normale Bremsweg eines Autos bei 50 km/h (Faustformel, ohne Reaktionsweg)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Sekunden dauert es bei einer normalen Ampel meistens, bis Gelb auf Rot springt?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch ist das Brandenburger Tor in Berlin ungefähr?",
+      "impostor": "Wie viele Buchstaben hat das deutsche Alphabet?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Säulen trägt das Brandenburger Tor insgesamt (vorn und hinten zusammen)?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie hoch ist der Olympiaturm in München ungefähr (in Metern)?",
+      "impostor": "Wie hoch ist der Eiffelturm ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie hoch ist das Ulmer Münster (höchster Kirchturm der Welt) in Metern?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist der Eiffelturm auf der zweiten Plattform ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Millionen Besucher hat der Eiffelturm ungefähr pro Jahr?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Meter hoch ist die Christusstatue (Cristo Redentor) in Rio de Janeiro (inkl. Sockel)?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter lang ist das Kolosseum in Rom ungefähr?",
+      "impostor": "Wie viele Länder sind in der UNO?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Tausend Zuschauer passten in der Antike ungefähr ins Kolosseum in Rom?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Kilometer lang ist das weltgrößte U-Bahn-Netz (Shanghai) ungefähr?",
+      "impostor": "Wie hoch ist der Burj Khalifa ungefähr (in Metern)?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele U-Bahn-Linien hat Berlin?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele U-Bahn-Stationen hat die Berliner U-Bahn ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bahnhöfe betreibt die Deutsche Bahn insgesamt ungefähr (in Tausend)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Kilometer Schienennetz gibt es in Deutschland insgesamt ungefähr (in Tausend km)?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": "Tsd. km"
+    },
+    {
+      "normal": "Wie viele Meter breit ist die normale Spurweite von Eisenbahngleisen in Europa (in cm)?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": "cm"
+    },
+    {
+      "normal": "Wie viele Tonnen wiegt eine normale elektrische Lokomotive (z. B. ICE-Triebkopf) ungefähr?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "t"
+    },
+    {
+      "normal": "Wie viele Tonnen wiegt ein voll beladener Airbus A380 maximal beim Start ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "t"
+    },
+    {
+      "normal": "Wie viele Meter lang muss eine Startbahn für große Langstreckenflugzeuge mindestens ungefähr sein (in Hunderten Metern)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele km/h schnell ist ein großes Verkehrsflugzeug ungefähr beim Abheben (Startgeschwindigkeit)?",
+      "impostor": "Wie viele Tage dauert eine menschliche Schwangerschaft ungefähr?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Millionen Passagiere fliegen am größten deutschen Flughafen (Frankfurt) pro Jahr ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Start- und Landebahnen hat der Flughafen Frankfurt am Main?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell fährt der schnellste kommerzielle Zug der Welt (Transrapid Shanghai)?",
+      "impostor": "Wie viele Meter lang ist eine Leichtathletik-Laufbahn?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell war das Überschallflugzeug Concorde ungefähr (in Hunderten km/h)?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch ist die höchste Staumauer der Welt (Jinping-I in China) ungefähr?",
+      "impostor": "Wie hoch ist der Eiffelturm ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist der Hoover Dam in den USA ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Kilometer lang ist die längste Brücke der Welt (Eisenbahnbrücke Danyang–Kunshan in China)?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist die höchste Brücke der Welt (Millau-Viadukt in Frankreich, Pylonhöhe)?",
+      "impostor": "Wie hoch ist der Eiffelturm ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist die Tower Bridge in London (Höhe der Türme) ungefähr?",
+      "impostor": "Wie viele Felder hat ein Schachbrett?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist der Big Ben (Elizabeth Tower) in London ungefähr?",
+      "impostor": "Wie viele Zentimeter hat ein Meter?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist das Riesenrad 'London Eye'?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem ungefähr?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Gondeln (Kapseln) hat das London Eye?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch ist das höchste Gebäude in Deutschland (Commerzbank Tower Frankfurt mit Antenne)?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist das One World Trade Center in New York (inkl. Spitze)?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist das Taj Mahal in Indien ungefähr?",
+      "impostor": "Wie viele Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Jahre dauerte der Bau des Taj Mahal ungefähr?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter lang ist der größte Flugzeugträger der Welt (USS Gerald R. Ford) ungefähr?",
+      "impostor": "Wie hoch ist der Eiffelturm ungefähr (in Metern)?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Flugzeuge passen ungefähr auf einen großen amerikanischen Flugzeugträger?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell fahren die schnellsten Serien-Sportwagen (z. B. Bugatti) ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele PS hat ein durchschnittlicher neu zugelassener PKW in Deutschland ungefähr?",
+      "impostor": "Wie viele Tage dauert ungefähr ein halbes Jahr?",
+      "unit": "PS"
+    },
+    {
+      "normal": "Wie viele Kilogramm wiegt ein normaler Mittelklasse-PKW ungefähr (in Hunderten kg)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gänge (Vorwärtsgänge) hat ein modernes Schaltgetriebe im Auto meistens?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millimeter Mindestprofiltiefe müssen Autoreifen in Deutschland gesetzlich haben (in Zehntel mm, 1,6 mm -> 16)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Bar Luftdruck haben normale Autoreifen meistens (in Zehntel Bar, ca. 2,3 -> 23)?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde darf ein normales E-Bike (Pedelec) in Deutschland maximal unterstützen?",
+      "impostor": "Wie viele Prozent sind ein Viertel?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde darf ein E-Scooter in Deutschland maximal fahren?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Jahre beträgt die Probezeit für Fahranfänger in Deutschland normalerweise?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro kostet ein normaler Autoführerschein (Klasse B) in Deutschland heute im Schnitt (in Hunderten Euro)?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde darf ein LKW auf deutschen Autobahnen maximal fahren?",
+      "impostor": "Wie viele Millionen Einwohner hat Deutschland ungefähr?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Tonnen darf ein normaler großer 40-Tonner-LKW in Deutschland maximal wiegen?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": "t"
+    },
+    {
+      "normal": "Wie viele Meter lang ist ein großer Sattelzug (LKW mit Auflieger) in Deutschland maximal ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Stunden dauert eine Fahrt mit dem Auto von München nach Hamburg ohne Stau ungefähr?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kilometer ist die Strecke von München nach Berlin über die Autobahn ungefähr lang?",
+      "impostor": "Wie viele Muskeln hat der menschliche Körper ungefähr?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Kilometer ist die längste Autobahn Deutschlands (A7) insgesamt ungefähr lang?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": "km"
+    },
+    {
+      "normal": "Wie viele Tausend Brücken gibt es ungefähr auf deutschen Bundesfernstraßen (Autobahnen + Bundesstraßen)?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Kilometer pro Stunde schnell fahren die schnellsten Achterbahnen der Welt ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": "km/h"
+    },
+    {
+      "normal": "Wie viele Meter hoch ist die höchste Achterbahn der Welt (Kingda Ka / Falcons Flight) ungefähr?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Sekunden dauert eine typische Achterbahnfahrt im Freizeitpark ungefähr?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter lang ist ein normaler Linienbus in der Stadt (Standardbus, kein Gelenkbus)?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Sitz- und Stehplätze zusammen hat ein normaler Gelenkbus in der Stadt ungefähr?",
+      "impostor": "Wie viele Millionen Kilometer ist die Sonne von der Erde entfernt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage dauert eine Schiffsreise mit einem Containerschiff von China nach Hamburg ungefähr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Meter hoch ist die Freiheitsstatue allein (ohne Sockel) ungefähr?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "m"
+    },
+    {
+      "normal": "Wie viele Tonnen wiegt der Eiffelturm (reines Eisen-Gewicht) ungefähr (in Tausend Tonnen)?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": "Tsd. t"
+    },
+    {
+      "normal": "Wie viele Jahre dauerte der Bau des Eiffelturms (1887 bis 1889)?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    }
+  ],
+  "wirtschaft": [
+    {
+      "normal": "Wie viele Stunden pro Woche arbeitet man bei einer normalen Vollzeitstelle in Deutschland?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tage Jahresurlaub hat ein Arbeitnehmer in Deutschland im Schnitt (Tarif)?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre Garantie sind in Deutschland gesetzlich als Gewährleistung vorgeschrieben?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent beträgt der normale Mehrwertsteuersatz in Deutschland?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent beträgt der ermäßigte Mehrwertsteuersatz in Deutschland (z. B. für Grundnahrungsmittel)?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie hoch ist der gesetzliche Mindestlohn in Deutschland pro Stunde ungefähr (in Euro)?",
+      "impostor": "Wie viele Karten hat eine Farbe im Poker-Deck?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Tage gesetzlichen Mindesturlaub hat man in Deutschland bei einer 5-Tage-Woche?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Monate beträgt das reguläre Renteneintrittsalter in Deutschland (in Jahren)?",
+      "impostor": "Wie viele Felder hat ein Schachbrett?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro beträgt das durchschnittliche Brutto-Jahresgehalt in Deutschland ungefähr (in Tausend Euro)?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "Tsd. €"
+    },
+    {
+      "normal": "Wie viele Euro Kindergeld gibt es in Deutschland pro Kind im Monat ungefähr?",
+      "impostor": "Wie viele Stunden sind 10 Tage?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Unternehmen bilden den wichtigsten deutschen Aktienindex (DAX)?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Länder nutzen offiziell den Euro als ihre Währung (Eurozone)?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele verschiedene Euro-Banknoten (Scheine) gibt es aktuell im Umlauf (5 bis 500 €)?",
+      "impostor": "Wie viele Tage hat eine Woche?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele verschiedene Euro-Münzen gibt es (1 Cent bis 2 Euro)?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Gramm wiegt eine 2-Euro-Münze ungefähr?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Millimeter lang ist ein 50-Euro-Schein ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein sehr langer Kinofilm?",
+      "unit": "mm"
+    },
+    {
+      "normal": "Wie viele Jahre dauert eine normale duale Berufsausbildung in Deutschland meistens?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauert ein normales Bachelor-Studium in Deutschland (Regelstudienzeit)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Semester dauert ein normales Bachelor-Studium regulär?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Wochen Sommerferien haben Schüler in Deutschland normalerweise?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Schultage hat ein normales Schuljahr in Deutschland ungefähr?",
+      "impostor": "Wie viele Länder sind in der UNO?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Schüler sitzen in Deutschland durchschnittlich in einer Schulklasse?",
+      "impostor": "Wie viele Stunden hat ein Tag?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Schüler besuchen in Deutschland insgesamt ungefähr allgemeinbildende Schulen?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Millionen Studierende gibt es in Deutschland ungefähr?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Jahre dauert die reguläre Grundschulzeit in den meisten deutschen Bundesländern?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Abgeordnete sitzen seit der Wahlrechtsreform im Deutschen Bundestag?",
+      "impostor": "Wie viele Muskeln hat der menschliche Körper ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauert eine reguläre Wahlperiode des Deutschen Bundestages?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre dauert die Amtszeit des deutschen Bundespräsidenten?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent der Zweitstimmen braucht eine Partei mindestens für den Einzug in den Bundestag?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Jahre alt muss man mindestens sein, um bei der Bundestagswahl wählen zu dürfen?",
+      "impostor": "Wie viele Löcher hat ein Golfplatz?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt muss man in Deutschland sein, um Bundespräsident werden zu können?",
+      "impostor": "Wie viele Kilometer ist ein Marathon ungefähr lang?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro kostet das Deutschlandticket (ÖPNV) pro Monat ungefähr?",
+      "impostor": "Wie viele Minuten hat eine Stunde?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Euro beträgt der monatliche Rundfunkbeitrag (GEZ) pro Haushalt in Deutschland ungefähr?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Prozent ihres Nettoeinkommens geben Haushalte in Deutschland im Schnitt für die Miete aus?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Quadratmeter Wohnfläche hat ein Mensch in Deutschland im Durchschnitt zur Verfügung?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": "m²"
+    },
+    {
+      "normal": "Wie viele Cent kostet eine Kilowattstunde (kWh) Haushaltsstrom in Deutschland im Schnitt ungefähr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": "ct"
+    },
+    {
+      "normal": "Wie viele Kilowattstunden (kWh) Strom verbraucht ein Single-Haushalt pro Jahr ungefähr (in Hunderten kWh)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Liter Trinkwasser verbraucht ein Mensch in Deutschland pro Tag im Schnitt?",
+      "impostor": "Wie viele Elemente stehen im Periodensystem?",
+      "unit": "l"
+    },
+    {
+      "normal": "Wie viele Kilogramm Hausmüll produziert ein Deutscher im Schnitt pro Jahr ungefähr?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "kg"
+    },
+    {
+      "normal": "Wie viele Millionen Menschen in Deutschland sind erwerbstätig (arbeiten)?",
+      "impostor": "Wie viele Chromosomen hat eine menschliche Zelle?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Prozent beträgt die normale Arbeitslosenquote in Deutschland ungefähr?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Millionen Menschen leben weltweit insgesamt ungefähr (in Milliarden)?",
+      "impostor": "Wie viele Planeten hat unser Sonnensystem?",
+      "unit": "Mrd."
+    },
+    {
+      "normal": "Wie viele Millionen Menschen werden weltweit ungefähr jeden Tag geboren (in Tausend)?",
+      "impostor": "Wie viele Tage hat ein Jahr?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Milliarden Euro beträgt das Bruttoinlandsprodukt (BIP) Deutschlands ungefähr (in Billionen Euro)?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": "Bio. €"
+    },
+    {
+      "normal": "Wie viele Milliarden Euro gibt der deutsche Staat pro Jahr ungefähr insgesamt aus (Bundeshaushalt in Hunderten Mrd.)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Billionen Dollar ist das wertvollste Unternehmen der Welt (z. B. Apple/NVIDIA) ungefähr wert?",
+      "impostor": "Wie viele Jahreszeiten gibt es?",
+      "unit": "Bio. $"
+    },
+    {
+      "normal": "Wie viele Milliarden Dollar besitzt der reichste Mensch der Welt ungefähr (in Hunderten Mrd.)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Milliarden Euro ist eine einzelne Milliarde in Millionen (wie viele Millionen sind 1 Milliarde)?",
+      "impostor": "Wie viele Meter sind ein Kilometer?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Prozent der Weltbevölkerung leben auf dem asiatischen Kontinent ungefähr?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent der Weltbevölkerung leben in Europa ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Jahre alt ist der Durchschnittsmensch in Deutschland (Medianalter)?",
+      "impostor": "Wie viele Chromosomen hat eine menschliche Zelle?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Kinder bekommt eine Frau in Deutschland statistisch im Durchschnitt (in Zehntel, z.B. 1,4 -> 14)?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Menschen in Deutschland haben einen Hund als Haustier ungefähr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Millionen Hauskatzen leben ungefähr in deutschen Haushalten?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Prozent der Deutschen besitzen Wohneigentum (eigenes Haus oder eigene Wohnung)?",
+      "impostor": "Wie viele Chromosomen hat eine menschliche Zelle?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Tage Rückgaberecht (Widerrufsrecht) hat man in der EU gesetzlich beim Online-Shopping?",
+      "impostor": "Wie viele Bundesländer hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro darf ein steuerfreier Minijob pro Monat in Deutschland ungefähr einbringen?",
+      "impostor": "Wie viele Blätter hat ein Standard-Paket Druckerpapier?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Prozent des weltweiten Stroms stammen ungefähr aus erneuerbaren Energien?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Prozent des deutschen Stroms stammen mittlerweile ungefähr aus erneuerbaren Energien?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Tausend Windkraftanlagen stehen ungefähr in Deutschland an Land?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Milliarden Euro Umsatz macht der Volkswagen-Konzern ungefähr pro Jahr (in Hunderten Mrd.)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tausend Mitarbeiter arbeiten beim Volkswagen-Konzern weltweit ungefähr?",
+      "impostor": "Wie viele Muskeln hat der menschliche Körper ungefähr?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Prozent Inflationsrate strebt die Europäische Zentralbank (EZB) langfristig als Ziel an?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Millionen Touristen besuchen Frankreich (meistbesuchtes Land der Welt) pro Jahr ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Millionen Übernachtungen gibt es pro Jahr ungefähr auf Mallorca (deutsche Urlauber in Mio.)?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Tage im Jahr ist der Deutsche im Schnitt krankgeschrieben?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro kostet eine normale Kinokarte in Deutschland am Wochenende im Durchschnitt?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Euro kostet ein normales Netflix-Standard-Abo (ohne Werbung) im Monat ungefähr?",
+      "impostor": "Wie viele Bundesländer hat Deutschland?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Euro kostet ein Spotify-Individual-Abo im Monat ungefähr?",
+      "impostor": "Wie viele Spieler hat eine Fußballmannschaft auf dem Platz?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Stunden am Tag verbringen Menschen in Deutschland im Schnitt mit Medien (TV, Handy, Internet)?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten dauert der durchschnittliche Arbeitsweg (eine Strecke) in Deutschland ungefähr?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Millionen Pakete werden in Deutschland ungefähr pro Tag verschickt?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Cent kostet das Porto für einen normalen Standardbrief in Deutschland ungefähr?",
+      "impostor": "Wie viele Minuten dauert ein reguläres Fußballspiel?",
+      "unit": "ct"
+    },
+    {
+      "normal": "Wie viele Gramm darf ein normaler Standardbrief bei der Deutschen Post maximal wiegen?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "g"
+    },
+    {
+      "normal": "Wie viele Milliarden Menschen weltweit haben keinen Zugang zu sicherem Trinkwasser ungefähr?",
+      "impostor": "Wie viele Augen hat ein Mensch?",
+      "unit": "Mrd."
+    },
+    {
+      "normal": "Wie viele Prozent der Weltbevölkerung leben heute ungefähr in Städten?",
+      "impostor": "Wie viele Sekunden hat eine Minute?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Megastädte (über 10 Mio. Einwohner) gibt es weltweit ungefähr?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Länder gehören zur NATO insgesamt?",
+      "impostor": "Wie viele Zähne hat ein erwachsener Mensch?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele ständige Mitglieder mit Vetorecht hat der UN-Sicherheitsrat?",
+      "impostor": "Wie viele Finger hat eine Hand?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sterne sind auf der Flagge der Europäischen Union?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Sterne sind auf der Flagge der USA?",
+      "impostor": "Wie viele Bundesstaaten haben die USA?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Streifen hat die Flagge der USA insgesamt?",
+      "impostor": "Wie viele Karten hat eine Farbe im Poker-Deck?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre beträgt die Verjährungsfrist für normale alltägliche Schulden/Rechnungen in Deutschland?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Monate Elternzeit kann man in Deutschland pro Kind insgesamt maximal nehmen (in Jahren)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro Taschengeld bekommen 14-jährige Jugendliche in Deutschland im Schnitt pro Monat?",
+      "impostor": "Wie viele Tage hat ein normaler Monat?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Milliarden Euro geben die Deutschen pro Jahr ungefähr für Weihnachtsgeschenke aus?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "Mrd. €"
+    },
+    {
+      "normal": "Wie viele Millionen Tonnen CO2 stößt Deutschland ungefähr pro Jahr aus (in Hunderten Mio. t)?",
+      "impostor": "Wie viele Saiten hat eine normale Gitarre?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Tonnen CO2 verursacht ein durchschnittlicher Mensch in Deutschland ungefähr pro Jahr?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": "t"
+    },
+    {
+      "normal": "Wie viele Prozent des weltweiten Goldes liegen schätzungsweise noch ungefördert in der Erde?",
+      "impostor": "Wie viele Finger und Zehen hat ein Mensch zusammen?",
+      "unit": "%"
+    },
+    {
+      "normal": "Wie viele Gramm wiegt ein standardmäßiger großer Goldbarren in einer Zentralbank (in kg, ca. 12,4 kg)?",
+      "impostor": "Wie viele Monate hat ein Jahr?",
+      "unit": "kg"
+    },
+    {
+      "normal": "Wie viele Euro kostet eine Feinunze Gold (ca. 31g) ungefähr (in Tausend Euro)?",
+      "impostor": "Wie viele Ampelfarben gibt es?",
+      "unit": "Tsd. €"
+    },
+    {
+      "normal": "Wie viele Millionen Menschen in Deutschland sind Mitglied in einem Sportverein?",
+      "impostor": "Wie viele Länder gehören zur Europäischen Union?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Millionen Menschen in Deutschland engagieren sich ehrenamtlich ungefähr?",
+      "impostor": "Wie viele Länder gehören zur Europäischen Union?",
+      "unit": "Mio."
+    },
+    {
+      "normal": "Wie viele Tausend Apotheken gibt es in Deutschland ungefähr?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": "Tsd."
+    },
+    {
+      "normal": "Wie viele Tausend Krankenhäuser gibt es in Deutschland ungefähr (in Hunderten)?",
+      "impostor": "Mit wie vielen Jahren ist man in Deutschland volljährig?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Notrufnummern (Polizei & Feuerwehr) gibt es in Deutschland (Summe aus 110 + 112)?",
+      "impostor": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Minuten braucht ein Rettungswagen in Deutschland im Schnitt ungefähr bis zum Einsatzort?",
+      "impostor": "Wie viele Nachbarländer hat Deutschland?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Jahre alt muss man in Deutschland sein, um voll strafmündig (Jugendstrafrecht ab 14) zu sein?",
+      "impostor": "Wie viele Bundesländer hat Deutschland ungefähr?",
+      "unit": ""
+    },
+    {
+      "normal": "Wie viele Euro kostet ein neuer deutscher Reisepass (ab 24 Jahren) ungefähr?",
+      "impostor": "Wie viele Prozent der Erdoberfläche sind mit Wasser bedeckt?",
+      "unit": "€"
+    },
+    {
+      "normal": "Wie viele Jahre ist ein deutscher Personalausweis (ab 24 Jahren) gültig?",
+      "impostor": "Wie viele Finger hat ein Mensch insgesamt?",
+      "unit": ""
+    }
+  ]
+}
