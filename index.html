@@ -32,6 +32,91 @@
             cobalt: '#2563EB',
             fresh: '#16A34A',
           }
+let wheelValue = 0;
+let wheelStep = 1;
+let wheelOffsetPx = 0;
+
+function setWheelStep(step) {
+  wheelStep = step;
+  document.querySelectorAll('.wheel-step-btn').forEach(btn => {
+    const active = Number(btn.dataset.step) === step;
+    btn.className = `wheel-step-btn px-3 py-1 rounded-lg border-2 border-borderink font-bold text-xs ${
+      active ? 'bg-ink text-white' : 'bg-paper text-ink'
+    }`;
+  });
+}
+
+function updateWheelUI(val) {
+  wheelValue = Math.max(0, Math.round(val));
+  const disp = document.getElementById('circa-display');
+  const inp = document.getElementById('player-answer-input');
+  const ticks = document.getElementById('circa-ticks');
+  if (disp) disp.textContent = wheelValue.toLocaleString('de-DE');
+  if (inp && document.activeElement !== inp) inp.value = wheelValue;
+  if (ticks) ticks.style.backgroundPosition = `${wheelOffsetPx}px bottom, ${wheelOffsetPx}px bottom`;
+}
+
+function syncFromInput(raw) {
+  const num = parseFloat(raw);
+  if (isNaN(num)) return;
+  wheelValue = Math.max(0, Math.round(num));
+  const disp = document.getElementById('circa-display');
+  if (disp) disp.textContent = wheelValue.toLocaleString('de-DE');
+}
+
+function initCircaWheel() {
+  const wheel = document.getElementById('circa-wheel');
+  if (!wheel || wheel.dataset.bound) return;
+  wheel.dataset.bound = '1';
+
+  let dragging = false;
+  let lastX = 0;
+  let carryPx = 0;
+  const pxPerStep = 14; // Wie viele Pixel Wischen = 1 Schritt
+
+  const startDrag = (clientX) => {
+    dragging = true;
+    lastX = clientX;
+    carryPx = 0;
+  };
+
+  const moveDrag = (clientX) => {
+    if (!dragging) return;
+    const dx = clientX - lastX; // Nach rechts = positiv = größer
+    lastX = clientX;
+    wheelOffsetPx += dx;
+    carryPx += dx;
+
+    const steps = Math.trunc(carryPx / pxPerStep);
+    if (steps !== 0) {
+      carryPx -= steps * pxPerStep;
+      updateWheelUI(wheelValue + steps * wheelStep);
+    } else {
+      const ticks = document.getElementById('circa-ticks');
+      if (ticks) ticks.style.backgroundPosition = `${wheelOffsetPx}px bottom, ${wheelOffsetPx}px bottom`;
+    }
+  };
+
+  const endDrag = () => { dragging = false; };
+
+  // Touch (Handy / iPad)
+  wheel.addEventListener('touchstart', e => startDrag(e.touches[0].clientX), { passive: true });
+  wheel.addEventListener('touchmove', e => moveDrag(e.touches[0].clientX), { passive: true });
+  wheel.addEventListener('touchend', endDrag);
+
+  // Maus (PC)
+  wheel.addEventListener('mousedown', e => startDrag(e.clientX));
+  window.addEventListener('mousemove', e => moveDrag(e.clientX));
+  window.addEventListener('mouseup', endDrag);
+
+  // Mausrad / Trackpad
+  wheel.addEventListener('wheel', e => {
+    e.preventDefault();
+    const dir = e.deltaY < 0 || e.deltaX > 0 ? 1 : -1;
+    wheelOffsetPx += dir * pxPerStep;
+    updateWheelUI(wheelValue + dir * wheelStep);
+  }, { passive: false });
+}
         }
       }
     }
@@ -110,6 +195,54 @@
     .animate-pop {
       animation: popIn 0.22s ease-out forwards;
     }
+.circa-wheel-track {
+  position: relative;
+  height: 68px;
+  border-radius: 16px;
+  border: 2px solid var(--border-ink, #18181B);
+  background: var(--bg-paper, #F4F4F5);
+  overflow: hidden;
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.circa-wheel-ticks {
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(
+      to right,
+      var(--text-muted, #71717A) 0px,
+      var(--text-muted, #71717A) 2px,
+      transparent 2px,
+      transparent 16px
+    ),
+    repeating-linear-gradient(
+      to right,
+      var(--text-ink, #18181B) 0px,
+      var(--text-ink, #18181B) 2px,
+      transparent 2px,
+      transparent 80px
+    );
+  background-size: 100% 35%, 100% 60%;
+  background-position: 0px bottom, 0px bottom;
+  background-repeat: repeat-x;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.circa-wheel-pointer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  transform: translateX(-50%);
+  background: #F43F5E;
+  z-index: 2;
+  pointer-events: none;
+}
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-cobalt selection:text-white">
@@ -1211,20 +1344,48 @@ ${avoidList ? `Vermeide diese Wörter: ${avoidList}` : ''}`;
             </div>
             <h2 class="font-display text-2xl font-extrabold text-ink leading-snug mb-6">${myQuestion}</h2>
             <form onsubmit="submitPlayerAnswer(event)" class="space-y-4">
-              <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-zinc-500 mb-1.5">Deine Schätzung</label>
-                <div class="relative">
-                  <input id="player-answer-input" type="number" step="any" inputmode="decimal" placeholder="0"
-                    class="game-input w-full px-4 py-4 pr-24 rounded-2xl font-mono font-bold text-3xl text-ink" required />
-                  <span class="absolute right-4 top-1/2 -translate-y-1/2 text-zinc-500 font-bold text-sm">${q.unit}</span>
-                </div>
-              </div>
+          <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-zinc-500 mb-2 text-center">Deine Schätzung</label>
+
+          <!-- Große Zahlen-Anzeige -->
+          <div class="text-center mb-3">
+            <span id="circa-display" class="font-display text-5xl font-extrabold text-ink tracking-tight">0</span>
+            <span class="text-zinc-500 font-bold text-lg ml-1">${q.unit || ''}</span>
+            <div class="text-xs font-bold text-zinc-500 mt-1">← kleiner · nach rechts größer →</div>
+          </div>
+
+          <!-- Scroll- / Wisch-Rad -->
+          <div id="circa-wheel" class="circa-wheel-track mb-3">
+            <div id="circa-ticks" class="circa-wheel-ticks"></div>
+            <div class="circa-wheel-pointer"></div>
+          </div>
+
+          <!-- Schrittweite -->
+          <div class="flex justify-center gap-2 mb-4">
+            <button type="button" onclick="setWheelStep(1)" data-step="1" class="wheel-step-btn px-3 py-1 rounded-lg border-2 border-borderink font-bold text-xs bg-ink text-white">±1</button>
+            <button type="button" onclick="setWheelStep(10)" data-step="10" class="wheel-step-btn px-3 py-1 rounded-lg border-2 border-borderink font-bold text-xs bg-paper text-ink">±10</button>
+            <button type="button" onclick="setWheelStep(100)" data-step="100" class="wheel-step-btn px-3 py-1 rounded-lg border-2 border-borderink font-bold text-xs bg-paper text-ink">±100</button>
+            <button type="button" onclick="setWheelStep(1000)" data-step="1000" class="wheel-step-btn px-3 py-1 rounded-lg border-2 border-borderink font-bold text-xs bg-paper text-ink">±1000</button>
+          </div>
+
+          <!-- Kleines Eingabefeld (mit deiner bestehenden ID) -->
+          <div class="flex items-center justify-center gap-2">
+            <span class="text-xs font-bold text-zinc-500">Oder eintippen:</span>
+            <input id="player-answer-input" type="number" step="any" inputmode="decimal" value="0"
+              oninput="syncFromInput(this.value)"
+              class="w-28 px-3 py-1.5 rounded-xl border-2 border-borderink bg-paper text-ink font-mono font-bold text-center text-base focus:outline-none" required />
+          </div>
+        </div>
               <button type="submit" class="game-btn w-full py-4 rounded-2xl bg-fresh text-white font-display font-extrabold text-xl">
                 Abgeben <i class="fa-solid fa-paper-plane ml-1"></i>
               </button>
             </form>
           </div>
-        `;
+        `; `;
+    wheelValue = 0;
+    wheelOffsetPx = 0;
+    initCircaWheel();
+  } else {
       } else {
         root.innerHTML = `
           <div class="w-full max-w-md mx-auto game-card-lg rounded-3xl p-6 sm:p-8 text-center animate-pop">
