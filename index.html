@@ -379,6 +379,21 @@
     </div>
   </div>
 
+  <!-- Answer Count-Up Overlay (Circa: zwischen Auflösung & Nächster Runde) -->
+  <div id="answer-reveal-overlay" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="game-card-lg rounded-3xl p-8 sm:p-12 max-w-2xl w-full text-center animate-pop">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-cobalt border-2 border-borderink text-white text-xs font-extrabold uppercase tracking-wider mb-4">
+        Die wahre Antwort
+      </span>
+      <p id="answer-reveal-question" class="font-display text-xl sm:text-2xl font-extrabold text-ink leading-snug mb-8"></p>
+      <div class="my-6 py-8 px-4 rounded-3xl bg-paper border-4 border-borderink shadow-[6px_6px_0px_#18181B]">
+        <div id="answer-reveal-number" class="font-mono text-6xl sm:text-8xl font-bold text-cobalt tracking-tight leading-none transition-transform duration-200">0</div>
+        <div id="answer-reveal-unit" class="font-display text-xl sm:text-2xl font-extrabold text-zinc-500 mt-3"></div>
+      </div>
+      <div id="answer-reveal-status" class="text-sm font-bold text-zinc-500 mt-4">Zählt hoch...</div>
+    </div>
+  </div>
+
   <!-- Main Shell -->
   <div class="min-h-screen flex flex-col">
     <!-- Top Header -->
@@ -493,6 +508,7 @@
       return {
         normalQuestion: chosen.normal,
         impostorQuestion: chosen.impostor,
+        normalAnswer: chosen.answer || '',
         unit: chosen.unit || '',
         expectedNormalMin: 20,
         expectedNormalMax: 150,
@@ -502,11 +518,11 @@
     }
 
     const FALLBACK_CIRCA_QUESTIONS = [
-      { normalQuestion: "Wie viele Liter Wasser verbraucht man bei einer 10-minütigen Dusche?", impostorQuestion: "Wie viele Liter passen ungefähr in einen großen Trekking-Rucksack?", unit: "Liter", expectedNormalMin: 80, expectedNormalMax: 150, expectedImpostorMin: 60, expectedImpostorMax: 110 },
-      { normalQuestion: "Wie hoch ist der Eiffelturm inklusive Antenne (in Metern)?", impostorQuestion: "Wie lang war die Titanic ungefähr (in Metern)?", unit: "m", expectedNormalMin: 300, expectedNormalMax: 340, expectedImpostorMin: 250, expectedImpostorMax: 290 },
-      { normalQuestion: "Wie viele Zähne hat ein erwachsener Mensch (inkl. Weisheitszähne)?", impostorQuestion: "Wie viele Figuren stehen beim Schach zu Beginn auf dem Brett?", unit: "", expectedNormalMin: 28, expectedNormalMax: 34, expectedImpostorMin: 28, expectedImpostorMax: 34 },
-      { normalQuestion: "Wie viele Knochen hat ein erwachsener Mensch im gesamten Körper?", impostorQuestion: "Wie viele Länder sind Mitglied der Vereinten Nationen?", unit: "", expectedNormalMin: 190, expectedNormalMax: 215, expectedImpostorMin: 185, expectedImpostorMax: 205 },
-      { normalQuestion: "Wie viele Zeitzonen gibt es auf der Erde (Standard-Zeitzonen)?", impostorQuestion: "Wie viele Buchstaben hat das griechische Alphabet?", unit: "", expectedNormalMin: 22, expectedNormalMax: 26, expectedImpostorMin: 22, expectedImpostorMax: 26 }
+      { normalQuestion: "Wie viele Liter Wasser verbraucht man bei einer 10-minütigen Dusche?", impostorQuestion: "Wie viele Liter passen ungefähr in einen großen Trekking-Rucksack?", normalAnswer: "120 Liter", unit: "Liter", expectedNormalMin: 80, expectedNormalMax: 150, expectedImpostorMin: 60, expectedImpostorMax: 110 },
+      { normalQuestion: "Wie hoch ist der Eiffelturm inklusive Antenne (in Metern)?", impostorQuestion: "Wie lang war die Titanic ungefähr (in Metern)?", normalAnswer: "330 m", unit: "m", expectedNormalMin: 300, expectedNormalMax: 340, expectedImpostorMin: 250, expectedImpostorMax: 290 },
+      { normalQuestion: "Wie hoch ist der Mount Everest (in Metern)?", impostorQuestion: "Wie tief ist die tiefste Stelle im Atlantik (in Metern)?", normalAnswer: "8.849 m", unit: "m", expectedNormalMin: 8000, expectedNormalMax: 9000, expectedImpostorMin: 8000, expectedImpostorMax: 9000 },
+      { normalQuestion: "Wie hoch ist der Burj Khalifa in Dubai (in Metern)?", impostorQuestion: "Wie hoch ist der Brocken im Harz (in Metern)?", normalAnswer: "828 m", unit: "m", expectedNormalMin: 750, expectedNormalMax: 900, expectedImpostorMin: 900, expectedImpostorMax: 1200 },
+      { normalQuestion: "Wie schnell ist der Schall in der Luft ungefähr (in m/s)?", impostorQuestion: "Wie hoch ist die Höchstgeschwindigkeit eines Formel-1-Autos (in km/h)?", normalAnswer: "343 m/s", unit: "", expectedNormalMin: 300, expectedNormalMax: 360, expectedImpostorMin: 320, expectedImpostorMax: 370 }
     ];
 
     const FALLBACK_CLASSIC_WORDS = [
@@ -970,6 +986,84 @@
       } catch (e) {}
     };
 
+    // --- COUNT-UP ANIMATION ZWISCHEN AUFLÖSUNG & NÄCHSTER RUNDE ---
+    function parseNumericAnswer(ansStr) {
+      if (!ansStr) return null;
+      const cleaned = String(ansStr).trim();
+      // Match optional minus, digits with German thousands dots and optional decimal comma
+      const m = cleaned.match(/^(-?\d{1,3}(?:\.\d{3})*(?:,\d+)?|-?\d+(?:,\d+)?)(.*)$/);
+      if (!m) return null;
+      const numPart = m[1];
+      const suffix = m[2].trim();
+      const decimals = numPart.includes(',') ? numPart.split(',')[1].length : 0;
+      const target = parseFloat(numPart.replace(/\./g, '').replace(',', '.'));
+      if (isNaN(target)) return null;
+      return { target, decimals, suffix };
+    }
+
+    window.playAnswerAnimationAndStartNextRound = function() {
+      const room = state.roomData;
+      const q = room?.currentQuestion;
+      if (!room || room.settings?.mode !== 'circa' || !q?.normalAnswer) {
+        return window.startRound();
+      }
+
+      const parsed = parseNumericAnswer(q.normalAnswer);
+      if (!parsed) {
+        return window.startRound();
+      }
+
+      const overlay = document.getElementById('answer-reveal-overlay');
+      const qEl = document.getElementById('answer-reveal-question');
+      const numEl = document.getElementById('answer-reveal-number');
+      const unitEl = document.getElementById('answer-reveal-unit');
+      const statusEl = document.getElementById('answer-reveal-status');
+
+      qEl.textContent = q.normalQuestion || '';
+      unitEl.textContent = parsed.suffix || q.unit || '';
+      numEl.textContent = '0';
+      numEl.className = 'font-mono text-6xl sm:text-8xl font-bold text-cobalt tracking-tight leading-none transition-transform duration-200';
+      statusEl.textContent = 'Zählt hoch...';
+      overlay.classList.remove('hidden');
+
+      const { target, decimals } = parsed;
+      const absTarget = Math.abs(target);
+      // Dauer skaliert leicht mit der Größenordnung (ca. 1.6s bis 2.8s)
+      const duration = Math.min(2800, Math.max(1500, 1300 + Math.log10(absTarget + 10) * 320));
+      const startTime = performance.now();
+
+      const formatVal = (val) => val.toLocaleString('de-DE', {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals
+      });
+
+      function tick(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(1, elapsed / duration);
+
+        // Beschleunigt immer stärker je größer die Zahl wird (Ease-In-Quad / Power 2.4)
+        const eased = Math.pow(progress, 2.4);
+        const currentVal = target * eased;
+
+        numEl.textContent = formatVal(currentVal);
+
+        if (progress < 1) {
+          requestAnimationFrame(tick);
+        } else {
+          numEl.textContent = formatVal(target);
+          numEl.classList.remove('text-cobalt');
+          numEl.classList.add('text-fresh', 'scale-110');
+          statusEl.textContent = 'Nächste Runde startet...';
+          setTimeout(() => {
+            overlay.classList.add('hidden');
+            window.startRound();
+          }, 1800);
+        }
+      }
+
+      requestAnimationFrame(tick);
+    };
+
     window.startRound = async function() {
       if (!currentUser || state.role !== 'host' || !state.roomData || state.isGenerating) return;
       const players = Object.values(state.roomData.players || {});
@@ -1408,7 +1502,7 @@
                   <label class="block text-xs font-extrabold uppercase tracking-wider text-zinc-500 mb-1.5">Kategorie (Circa)</label>
                   <select id="host-category-select" onchange="updateSetting('category', this.value)"
                     class="w-full px-3.5 py-2.5 rounded-xl bg-paper border-2 border-borderink font-bold text-ink text-sm focus:outline-none">
-                    <option value="alle">🎲 Alle Kategorien (1.000 Fragen)</option>
+                    <option value="alle">🎲 Alle Kategorien (1.000 Schätzfragen)</option>
                     <option value="geografie">🌍 Geografie & Erde (100)</option>
                     <option value="wissenschaft">🔬 Wissenschaft & Natur (100)</option>
                     <option value="geschichte">🏛️ Geschichte & Politik (100)</option>
@@ -2060,8 +2154,14 @@
             <div class="game-card-lg rounded-3xl p-6 space-y-4">
               ${room.settings.mode === 'circa' ? `
                 <div>
-                  <span class="text-xs font-extrabold uppercase text-cobalt">Normale Frage</span>
+                  <span class="text-xs font-extrabold uppercase text-cobalt">Normale Frage (Crewmates)</span>
                   <p class="font-bold text-ink text-base mt-1">${q.normalQuestion}</p>
+                  ${q.normalAnswer ? `
+                    <div class="mt-2.5 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-fresh/15 border-2 border-fresh">
+                      <span class="text-xs font-extrabold uppercase text-fresh">Echte Antwort:</span>
+                      <span class="font-mono font-bold text-fresh text-lg">${q.normalAnswer}</span>
+                    </div>
+                  ` : ''}
                 </div>
                 <div class="pt-3 border-t-2 border-zinc-200">
                   <span class="text-xs font-extrabold uppercase text-coral">Geheime Impostor-Frage</span>
@@ -2085,7 +2185,7 @@
 
           ${isHost ? `
             <div class="flex flex-wrap justify-center gap-4 pt-2">
-              <button onclick="startRound()" class="game-btn px-8 py-4 rounded-2xl bg-cobalt text-white font-display font-extrabold text-lg">
+              <button onclick="playAnswerAnimationAndStartNextRound()" class="game-btn px-8 py-4 rounded-2xl bg-cobalt text-white font-display font-extrabold text-lg">
                 <i class="fa-solid fa-forward mr-2"></i> Nächste Runde
               </button>
               <button onclick="backToLobby()" class="game-btn px-6 py-4 rounded-2xl bg-white text-ink font-display font-bold text-base">
