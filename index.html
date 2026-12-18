@@ -1042,6 +1042,7 @@
       try {
         await updateDoc(getRoomDocRef(state.roomCode), {
           phase: 'guessing',
+          votedOutId: null,
           round: (state.roomData.round || 0) + 1,
           clueRound: 1,
           clueHistory: [],
@@ -1234,10 +1235,31 @@
     };
 
     window.revealResults = async function() {
-      if (!currentUser || state.role !== 'host' || !state.roomCode) return;
+      if (!currentUser || state.role !== 'host' || !state.roomCode || !state.roomData) return;
       clearBotTimeouts();
+
+      // Einmalig zentral auf dem Host auswerten (verhindert Abweichungen & erkennt Gleichstand)
+      const players = Object.values(state.roomData.players || {});
+      const voteCounts = {};
+      players.forEach(p => {
+        if (p.vote) voteCounts[p.vote] = (voteCounts[p.vote] || 0) + 1;
+      });
+
+      let maxVotes = 0;
+      Object.values(voteCounts).forEach(c => { if (c > maxVotes) maxVotes = c; });
+
+      const topCandidates = Object.entries(voteCounts)
+        .filter(([, c]) => c === maxVotes && maxVotes > 0)
+        .map(([pid]) => pid);
+
+      // Nur bei eindeutiger Mehrheit wird jemand rausgewählt, sonst Gleichstand (null)
+      const votedOutId = topCandidates.length === 1 ? topCandidates[0] : null;
+
       try {
-        await updateDoc(getRoomDocRef(state.roomCode), { phase: 'reveal' });
+        await updateDoc(getRoomDocRef(state.roomCode), {
+          phase: 'reveal',
+          votedOutId: votedOutId
+        });
       } catch (e) {}
     };
 
@@ -2042,16 +2064,8 @@
       const q = room.currentQuestion;
       const players = Object.values(room.players || {});
 
-      const voteCounts = {};
-      players.forEach(p => { if (p.vote) voteCounts[p.vote] = (voteCounts[p.vote] || 0) + 1; });
-
-      let topVotedId = null;
-      let maxVotes = 0;
-      Object.entries(voteCounts).forEach(([pid, count]) => {
-        if (count > maxVotes) { maxVotes = count; topVotedId = pid; }
-      });
-
-      const votedOut = topVotedId ? room.players?.[topVotedId] : null;
+      // Zentral vom Host gespeichertes Ergebnis nutzen (100% identisch auf allen Geräten)
+      const votedOut = room.votedOutId ? room.players?.[room.votedOutId] : null;
       const impostors = players.filter(p => p.isImpostor);
       const crewWon = votedOut && votedOut.isImpostor;
 
