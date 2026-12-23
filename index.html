@@ -379,6 +379,31 @@
     </div>
   </div>
 
+  <!-- Impostor Word Guess Modal (Klassisch: Jederzeit All-in raten) -->
+  <div id="impostor-guess-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeImpostorGuessModal()">
+    <div class="game-card-lg rounded-3xl p-7 max-w-md w-full text-center animate-pop" onclick="event.stopPropagation()">
+      <div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-coral border-2 border-borderink flex items-center justify-center text-white text-2xl">
+        <i class="fa-solid fa-lightbulb"></i>
+      </div>
+      <h3 class="font-display text-2xl font-extrabold text-ink mb-1">Geheimwort erraten</h3>
+      <p class="text-zinc-600 text-sm mb-5">
+        <strong>Alles oder nichts:</strong> Liegst du richtig, gewinnst du sofort. Liegst du falsch, verlierst du sofort!
+      </p>
+      <form onsubmit="submitImpostorWordGuess(event, 'impostor-modal-input')" class="space-y-4">
+        <input id="impostor-modal-input" type="text" maxlength="32" placeholder="Geheimwort eingeben..."
+          class="game-input w-full px-4 py-3.5 rounded-xl font-bold text-lg text-center text-ink" required />
+        <div class="flex gap-2">
+          <button type="button" onclick="closeImpostorGuessModal()" class="game-btn-sm flex-1 py-3 rounded-xl bg-paper text-ink font-bold text-sm">
+            Abbrechen
+          </button>
+          <button type="submit" class="game-btn flex-1 py-3 rounded-xl bg-coral text-white font-display font-extrabold text-base">
+            Jetzt raten!
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <!-- Main Shell -->
   <div class="min-h-screen flex flex-col">
     <!-- Top Header -->
@@ -1043,6 +1068,9 @@
         await updateDoc(getRoomDocRef(state.roomCode), {
           phase: 'guessing',
           votedOutId: null,
+          impostorGuess: null,
+          impostorGuessCorrect: null,
+          impostorGuessBy: null,
           round: (state.roomData.round || 0) + 1,
           clueRound: 1,
           clueHistory: [],
@@ -1255,10 +1283,72 @@
       // Nur bei eindeutiger Mehrheit wird jemand rausgewählt, sonst Gleichstand (null)
       const votedOutId = topCandidates.length === 1 ? topCandidates[0] : null;
 
+      const isClassic = state.roomData.settings?.mode === 'classic';
+      const caughtImpostor = votedOutId && state.roomData.players?.[votedOutId]?.isImpostor;
+
+      try {
+        await updateDoc(getRoomDocRef(state.roomCode), {
+          phase: (isClassic && caughtImpostor) ? 'impostor_last_chance' : 'reveal',
+          votedOutId: votedOutId,
+          impostorGuess: null,
+          impostorGuessCorrect: null,
+          impostorGuessBy: null
+        });
+      } catch (e) {}
+    };
+
+
+    window.openImpostorGuessModal = function() {
+      const modal = document.getElementById('impostor-guess-modal');
+      const inp = document.getElementById('impostor-modal-input');
+      if (inp) inp.value = '';
+      if (modal) modal.classList.remove('hidden');
+      setTimeout(() => inp?.focus(), 60);
+    };
+
+    window.closeImpostorGuessModal = function() {
+      document.getElementById('impostor-guess-modal')?.classList.add('hidden');
+    };
+
+    window.submitImpostorWordGuess = async function(e, inputId = 'last-chance-input') {
+      if (e) e.preventDefault();
+      if (!currentUser || !state.roomCode || !state.playerId || !state.roomData) return;
+
+      const inp = document.getElementById(inputId);
+      const rawGuess = inp?.value?.trim();
+      if (!rawGuess) {
+        showToast('Bitte gib ein Wort ein.', 'warning');
+        return;
+      }
+
+      const secret = (state.roomData.currentQuestion?.secretWord || '').trim().toLowerCase().replace(/\s+/g, ' ');
+      const normalizedGuess = rawGuess.toLowerCase().replace(/\s+/g, ' ');
+      const isCorrect = secret.length > 0 && normalizedGuess === secret;
+
+      window.closeImpostorGuessModal();
+      clearTimer();
+      clearBotTimeouts();
+
       try {
         await updateDoc(getRoomDocRef(state.roomCode), {
           phase: 'reveal',
-          votedOutId: votedOutId
+          impostorGuess: rawGuess,
+          impostorGuessCorrect: isCorrect,
+          impostorGuessBy: state.playerId
+        });
+      } catch (err) {
+        showToast('Übermittlung fehlgeschlagen.', 'error');
+      }
+    };
+
+    window.skipImpostorLastChance = async function() {
+      if (!currentUser || state.role !== 'host' || !state.roomCode) return;
+      try {
+        await updateDoc(getRoomDocRef(state.roomCode), {
+          phase: 'reveal',
+          impostorGuess: null,
+          impostorGuessCorrect: false,
+          impostorGuessBy: null
         });
       } catch (e) {}
     };
@@ -1324,6 +1414,20 @@
     // =========================================================================
     // 6. VIEWS
     // =========================================================================
+    function getImpostorGuessButtonHtml() {
+      const room = state.roomData;
+      const me = room?.players?.[state.playerId];
+      if (!room || room.settings?.mode !== 'classic' || !me?.isImpostor) return '';
+      return `
+        <div class="mt-4 pt-4 border-t-2 border-zinc-200">
+          <button type="button" onclick="openImpostorGuessModal()"
+            class="game-btn-sm w-full py-3 rounded-xl bg-coral/15 hover:bg-coral hover:text-white text-coral border-coral font-display font-extrabold text-sm transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-lightbulb"></i> Geheimwort erraten (All-in)
+          </button>
+        </div>
+      `;
+    }
+
     function renderApp() {
       const root = document.getElementById('app-root');
       if (!state.role || !state.roomData) return renderStartScreen(root);
@@ -1335,6 +1439,7 @@
         else if (phase === 'results') renderHostResults(root);
         else if (phase === 'round_decision') renderHostDecision(root);
         else if (phase === 'voting') renderHostVoting(root);
+        else if (phase === 'impostor_last_chance') renderImpostorLastChance(root, true);
         else if (phase === 'reveal') renderRevealScreen(root, true);
         else if (phase === 'answer_anim') renderAnswerAnimScreen(root, true);
       } else {
@@ -1343,6 +1448,7 @@
         else if (phase === 'results') renderPlayerResults(root);
         else if (phase === 'round_decision') renderPlayerDecision(root);
         else if (phase === 'voting') renderPlayerVoting(root);
+        else if (phase === 'impostor_last_chance') renderImpostorLastChance(root, false);
         else if (phase === 'reveal') renderRevealScreen(root, false);
         else if (phase === 'answer_anim') renderAnswerAnimScreen(root, false);
       }
@@ -1462,17 +1568,17 @@
                   <label class="block text-xs font-extrabold uppercase tracking-wider text-zinc-500 mb-1.5">Kategorie (Circa)</label>
                   <select id="host-category-select" onchange="updateSetting('category', this.value)"
                     class="w-full px-3.5 py-2.5 rounded-xl bg-paper border-2 border-borderink font-bold text-ink text-sm focus:outline-none">
-                    <option value="alle">🎲 Alle Kategorien (1.000 Schätzfragen)</option>
-                    <option value="geografie">🌍 Geografie & Erde (100)</option>
-                    <option value="wissenschaft">🔬 Wissenschaft & Natur (100)</option>
-                    <option value="geschichte">🏛️ Geschichte & Politik (100)</option>
-                    <option value="sport">⚽ Sport & Rekorde (100)</option>
-                    <option value="kultur">🎬 Kultur, Film & Musik (100)</option>
-                    <option value="technik">💻 Technik, Gaming & Internet (100)</option>
-                    <option value="mensch">🧠 Mensch & Körper (100)</option>
-                    <option value="essen">🍕 Essen, Trinken & Konsum (100)</option>
-                    <option value="verkehr">✈️ Verkehr & Bauwerke (100)</option>
-                    <option value="wirtschaft">💶 Wirtschaft & Gesellschaft (100)</option>
+                    <option value="alle">🎲 Alle Kategorien (10.000 Random-Fragen)</option>
+                    <option value="geografie">🌍 Geografie & Erde (1.000)</option>
+                    <option value="wissenschaft">🔬 Wissenschaft & Natur (1.000)</option>
+                    <option value="geschichte">🏛️ Geschichte & Politik (1.000)</option>
+                    <option value="sport">⚽ Sport & Rekorde (1.000)</option>
+                    <option value="kultur">🎬 Kultur, Film & Musik (1.000)</option>
+                    <option value="technik">💻 Technik, Gaming & Internet (1.000)</option>
+                    <option value="mensch">🧠 Mensch & Körper (1.000)</option>
+                    <option value="essen">🍕 Essen, Trinken & Konsum (1.000)</option>
+                    <option value="verkehr">✈️ Verkehr & Bauwerke (1.000)</option>
+                    <option value="wirtschaft">💶 Wirtschaft & Gesellschaft (1.000)</option>
                   </select>
                 </div>
 
@@ -1721,6 +1827,7 @@
               ${room.settings.mode === 'circa' && q.unit ? `<span class="text-sm font-bold text-zinc-600 ml-1">${q.unit}</span>` : ''}
             </div>
             <p class="text-zinc-600 text-sm">Warte auf die anderen Spieler...</p>
+            ${getImpostorGuessButtonHtml()}
           </div>
         `;
         return;
@@ -1814,6 +1921,7 @@
                 Wort abgeben <i class="fa-solid fa-paper-plane ml-1"></i>
               </button>
             </form>
+            ${getImpostorGuessButtonHtml()}
           </div>
         `;
       }
@@ -1885,6 +1993,7 @@
           <p class="text-zinc-600 text-sm">
             Vergleicht alle Antworten und diskutiert, wer der Impostor sein könnte.
           </p>
+          ${getImpostorGuessButtonHtml()}
         </div>
       `;
     }
@@ -1958,6 +2067,7 @@
               🗳️ Jetzt Impostor voten
             </button>
           </div>
+          ${getImpostorGuessButtonHtml()}
         </div>
       `;
     }
@@ -2054,8 +2164,65 @@
               </button>
             `).join('')}
           </div>
+          ${getImpostorGuessButtonHtml()}
         </div>
       `;
+    }
+
+    // --- IMPOSTOR LAST CHANCE (Wenn im klassischen Modus gevotet) ---
+    function renderImpostorLastChance(root, isHost) {
+      const room = state.roomData;
+      const q = room.currentQuestion;
+      const caught = room.votedOutId ? room.players?.[room.votedOutId] : null;
+      const isCaughtMe = !isHost && state.playerId === room.votedOutId;
+      const key = `last_chance_${room.round}`;
+
+      if (root.querySelector('#last-chance-card')?.dataset.key === key) return;
+
+      if (isCaughtMe) {
+        root.innerHTML = `
+          <div id="last-chance-card" data-key="${key}" class="w-full max-w-md mx-auto game-card-lg rounded-3xl p-7 text-center animate-pop">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-coral border-2 border-borderink flex items-center justify-center text-white text-3xl mb-4 shadow-[3px_3px_0px_#18181B]">
+              <i class="fa-solid fa-user-secret"></i>
+            </div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-coral text-white text-xs font-extrabold uppercase mb-3">Enttarnt! Letzte Chance</span>
+            <h2 class="font-display text-2xl font-extrabold text-ink mb-2">Errate das Geheimwort!</h2>
+            <p class="text-zinc-600 text-sm mb-5">
+              Kategorie: <strong class="text-ink">${q?.category || ''}</strong>${q?.hintWord ? ` · Hilfswort: <strong class="text-ink">${q.hintWord}</strong>` : ''}<br/>
+              Liegst du richtig, gewinnst du die Runde noch!
+            </p>
+            <form onsubmit="submitImpostorWordGuess(event, 'last-chance-input')" class="space-y-4">
+              <input id="last-chance-input" type="text" maxlength="32" placeholder="Geheimwort eingeben..."
+                class="game-input w-full px-4 py-3.5 rounded-xl font-bold text-xl text-center text-ink" required />
+              <button type="submit" class="game-btn w-full py-4 rounded-2xl bg-coral text-white font-display font-extrabold text-lg">
+                Jetzt raten! <i class="fa-solid fa-bolt ml-1"></i>
+              </button>
+            </form>
+          </div>
+        `;
+      } else {
+        root.innerHTML = `
+          <div id="last-chance-card" data-key="${key}" class="w-full max-w-2xl mx-auto game-card-lg rounded-3xl p-8 sm:p-10 text-center animate-pop">
+            <div class="w-16 h-16 mx-auto rounded-2xl bg-coral border-2 border-borderink flex items-center justify-center text-white text-3xl mb-4 shadow-[3px_3px_0px_#18181B]">
+              <i class="fa-solid fa-user-secret"></i>
+            </div>
+            <span class="inline-block px-4 py-1.5 rounded-full bg-amber-300 border-2 border-borderink text-black text-xs font-extrabold uppercase tracking-wider mb-3">
+              Letzte Chance für den Impostor!
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-ink mb-2">
+              ${caught?.name || 'Der Impostor'} wurde enttarnt!
+            </h2>
+            <p class="text-zinc-600 text-base mb-6">
+              <strong>${caught?.name || 'Der Impostor'}</strong> hat jetzt noch eine letzte Chance, das Geheimwort zu erraten und das Spiel zu drehen...
+            </p>
+            ${isHost ? `
+              <button onclick="skipImpostorLastChance()" class="game-btn-sm px-6 py-3 rounded-xl bg-paper text-ink font-bold text-sm">
+                Überspringen & direkt auflösen
+              </button>
+            ` : ''}
+          </div>
+        `;
+      }
     }
 
     // --- REVEAL ---
@@ -2067,7 +2234,26 @@
       // Zentral vom Host gespeichertes Ergebnis nutzen (100% identisch auf allen Geräten)
       const votedOut = room.votedOutId ? room.players?.[room.votedOutId] : null;
       const impostors = players.filter(p => p.isImpostor);
-      const crewWon = votedOut && votedOut.isImpostor;
+      const guesser = room.impostorGuessBy ? room.players?.[room.impostorGuessBy] : null;
+      const hasGuess = Boolean(room.impostorGuess);
+
+      let crewWon = Boolean(votedOut && votedOut.isImpostor);
+      let headline = votedOut ? `${votedOut.name} wurde rausgewählt!` : 'Unentschieden!';
+      let subtext = votedOut
+        ? (votedOut.isImpostor ? 'Volltreffer – der Impostor wurde enttarnt!' : 'Daneben – das war ein unschuldiges Crew-Mitglied.')
+        : 'Niemand hatte die Mehrheit der Stimmen.';
+
+      if (hasGuess) {
+        if (room.impostorGuessCorrect) {
+          crewWon = false;
+          headline = `${guesser?.name || 'Der Impostor'} hat das Wort erraten!`;
+          subtext = `Geratenes Wort: „${room.impostorGuess}“ — Volltreffer! Der Impostor gewinnt die Runde.`;
+        } else {
+          crewWon = true;
+          headline = `${guesser?.name || 'Der Impostor'} hat falsch geraten!`;
+          subtext = `Geratenes Wort: „${room.impostorGuess}“ — Daneben! Die Crew gewinnt die Runde.`;
+        }
+      }
 
       root.innerHTML = `
         <div class="w-full max-w-4xl mx-auto animate-pop space-y-6">
@@ -2076,12 +2262,10 @@
               ${crewWon ? 'Die Crew gewinnt!' : 'Die Impostor gewinnen!'}
             </span>
             <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-ink mb-2">
-              ${votedOut ? `${votedOut.name} wurde rausgewählt!` : 'Unentschieden!'}
+              ${headline}
             </h2>
             <p class="text-zinc-700 font-medium text-base">
-              ${votedOut
-                ? (votedOut.isImpostor ? 'Volltreffer – der Impostor wurde enttarnt!' : 'Daneben – das war ein unschuldiges Crew-Mitglied.')
-                : 'Niemand hatte die Mehrheit der Stimmen.'}
+              ${subtext}
             </p>
           </div>
 
