@@ -916,6 +916,7 @@
         normalQuestion: chosen.q,
         impostorQuestion: partner.q,
         normalAnswer: chosen.answer,
+        impostorAnswer: partner.answer,
         unit: chosen.displayUnit,
         impostorUnit: partner.displayUnit,
         unitKey: chosen.unitKey,
@@ -927,11 +928,11 @@
     }
 
     const FALLBACK_CIRCA_QUESTIONS = [
-      { normalQuestion: "Wie viele Liter Wasser verbraucht man bei einer 10-minütigen Dusche?", impostorQuestion: "Wie viele Liter passen ungefähr in einen großen Trekking-Rucksack?", normalAnswer: "120 Liter", unit: "l", impostorUnit: "l", expectedNormalMin: 80, expectedNormalMax: 150, expectedImpostorMin: 60, expectedImpostorMax: 110 },
-      { normalQuestion: "Wie hoch ist der Eiffelturm inklusive Antenne (in Metern)?", impostorQuestion: "Wie lang war die Titanic ungefähr (in Metern)?", normalAnswer: "330 m", unit: "m", impostorUnit: "m", expectedNormalMin: 300, expectedNormalMax: 340, expectedImpostorMin: 250, expectedImpostorMax: 290 },
-      { normalQuestion: "Wie hoch ist der Mount Everest (in Metern)?", impostorQuestion: "Wie tief ist die tiefste Stelle im Atlantik (in Metern)?", normalAnswer: "8.849 m", unit: "m", impostorUnit: "m", expectedNormalMin: 8000, expectedNormalMax: 9000, expectedImpostorMin: 8000, expectedImpostorMax: 9000 },
-      { normalQuestion: "Wie hoch ist der Burj Khalifa in Dubai (in Metern)?", impostorQuestion: "Wie hoch ist der Brocken im Harz (in Metern)?", normalAnswer: "828 m", unit: "m", impostorUnit: "m", expectedNormalMin: 750, expectedNormalMax: 900, expectedImpostorMin: 900, expectedImpostorMax: 1200 },
-      { normalQuestion: "Wie hoch ist der Berliner Fernsehturm inklusive Antenne (in Metern)?", impostorQuestion: "Wie lang ist ein 12-teiliger ICE 4 (in Metern)?", normalAnswer: "368 m", unit: "m", impostorUnit: "m", expectedNormalMin: 300, expectedNormalMax: 420, expectedImpostorMin: 280, expectedImpostorMax: 420 }
+      { normalQuestion: "Wie viele Liter Wasser verbraucht man bei einer 10-minütigen Dusche?", impostorQuestion: "Wie viele Liter passen ungefähr in einen großen Trekking-Rucksack?", normalAnswer: "120 Liter", impostorAnswer: "75 Liter", unit: "l", impostorUnit: "l", expectedNormalMin: 80, expectedNormalMax: 150, expectedImpostorMin: 60, expectedImpostorMax: 110 },
+      { normalQuestion: "Wie hoch ist der Eiffelturm inklusive Antenne (in Metern)?", impostorQuestion: "Wie lang war die Titanic ungefähr (in Metern)?", normalAnswer: "330 m", impostorAnswer: "269 m", unit: "m", impostorUnit: "m", expectedNormalMin: 300, expectedNormalMax: 340, expectedImpostorMin: 250, expectedImpostorMax: 290 },
+      { normalQuestion: "Wie hoch ist der Mount Everest (in Metern)?", impostorQuestion: "Wie tief ist die tiefste Stelle im Atlantik (in Metern)?", normalAnswer: "8.849 m", impostorAnswer: "8.376 m", unit: "m", impostorUnit: "m", expectedNormalMin: 8000, expectedNormalMax: 9000, expectedImpostorMin: 8000, expectedImpostorMax: 9000 },
+      { normalQuestion: "Wie hoch ist der Burj Khalifa in Dubai (in Metern)?", impostorQuestion: "Wie hoch ist der Brocken im Harz (in Metern)?", normalAnswer: "828 m", impostorAnswer: "1.141 m", unit: "m", impostorUnit: "m", expectedNormalMin: 750, expectedNormalMax: 900, expectedImpostorMin: 900, expectedImpostorMax: 1200 },
+      { normalQuestion: "Wie hoch ist der Berliner Fernsehturm inklusive Antenne (in Metern)?", impostorQuestion: "Wie lang ist ein 12-teiliger ICE 4 (in Metern)?", normalAnswer: "368 m", impostorAnswer: "346 m", unit: "m", impostorUnit: "m", expectedNormalMin: 300, expectedNormalMax: 420, expectedImpostorMin: 280, expectedImpostorMax: 420 }
     ];
 
     const FALLBACK_CLASSIC_WORDS = [
@@ -1989,17 +1990,17 @@
                   <label class="block text-xs font-extrabold uppercase tracking-wider text-zinc-500 mb-1.5">Kategorie (Circa)</label>
                   <select id="host-category-select" onchange="updateSetting('category', this.value)"
                     class="w-full px-3.5 py-2.5 rounded-xl bg-paper border-2 border-borderink font-bold text-ink text-sm focus:outline-none">
-                    <option value="alle">🎲 Alle Kategorien (898 Fragen · 16.000+ Kombis)</option>
-                    <option value="geografie">🌍 Geografie & Erde (98)</option>
-                    <option value="wissenschaft">🔬 Wissenschaft & Natur (81)</option>
-                    <option value="geschichte">🏛️ Geschichte & Politik (97)</option>
-                    <option value="sport">⚽ Sport & Rekorde (94)</option>
-                    <option value="kultur">🎬 Kultur, Film & Musik (96)</option>
-                    <option value="technik">💻 Technik, Gaming & Internet (76)</option>
-                    <option value="mensch">🧠 Mensch & Körper (83)</option>
-                    <option value="essen">🍕 Essen, Trinken & Konsum (99)</option>
-                    <option value="verkehr">✈️ Verkehr & Bauwerke (87)</option>
-                    <option value="wirtschaft">💶 Wirtschaft & Gesellschaft (87)</option>
+                    <option value="alle">🎲 Alle Kategorien (2098 Fragen · 16.000+ Kombis)</option>
+                    <option value="geografie">🌍 Geografie & Erde (224)</option>
+                    <option value="wissenschaft">🔬 Wissenschaft & Natur (194)</option>
+                    <option value="geschichte">🏛️ Geschichte & Politik (223)</option>
+                    <option value="sport">⚽ Sport & Rekorde (220)</option>
+                    <option value="kultur">🎬 Kultur, Film & Musik (213)</option>
+                    <option value="technik">💻 Technik, Gaming & Internet (190)</option>
+                    <option value="mensch">🧠 Mensch & Körper (199)</option>
+                    <option value="essen">🍕 Essen, Trinken & Konsum (215)</option>
+                    <option value="verkehr">✈️ Verkehr & Bauwerke (213)</option>
+                    <option value="wirtschaft">💶 Wirtschaft & Gesellschaft (207)</option>
                   </select>
                 </div>
 
@@ -2724,6 +2725,12 @@
                 <div class="pt-3 border-t-2 border-zinc-200">
                   <span class="text-xs font-extrabold uppercase text-coral">Geheime Impostor-Frage</span>
                   <p class="font-bold text-ink text-base mt-1">${q.impostorQuestion}</p>
+                  ${q.impostorAnswer ? `
+                    <div class="mt-2.5 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-coral/15 border-2 border-coral">
+                      <span class="text-xs font-extrabold uppercase text-coral">Echte Antwort:</span>
+                      <span class="font-mono font-bold text-coral text-lg">${q.impostorAnswer}</span>
+                    </div>
+                  ` : ''}
                 </div>
               ` : `
                 <div>
@@ -2784,6 +2791,12 @@
             <div id="answer-anim-number" class="font-mono text-5xl sm:text-8xl font-bold text-cobalt tracking-tight leading-none transition-transform duration-200">0</div>
             <div class="font-display text-lg sm:text-2xl font-extrabold text-zinc-500 mt-3">${parsed.suffix || q.unit || ''}</div>
           </div>
+          ${q.impostorAnswer ? `
+            <div class="mt-4 pt-4 border-t-2 border-zinc-200">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-coral block mb-1">Impostor-Frage: Echte Antwort</span>
+              <span class="font-mono font-bold text-coral text-xl sm:text-2xl">${q.impostorAnswer}</span>
+            </div>
+          ` : ''}
           <div id="answer-anim-status" class="text-sm font-bold text-zinc-500 mt-4">Zählt hoch...</div>
         </div>
       `;
